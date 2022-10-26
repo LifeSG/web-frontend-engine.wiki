@@ -1,6 +1,6 @@
 # mol-frontend-engine → web-frontend-engine v1
 
-## Removal of schema key and fields as an object
+## Removal of schema key and update fields as an object
 
 - `schema` key has been removed
 - `fields` key is moved to the top level

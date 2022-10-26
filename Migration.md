@@ -34,6 +34,21 @@
 }
 ```
 
+## validationMode and revalidationMode
+
+- New top-level keys introduced as part of `react-hook-form`
+- Optional but have drastic impact to validation behaviours, refer to storybook for more info
+
+```js
+// new
+{
+	"id": "my-form",
+	"validationMode": "onSubmit",
+	"revalidationMode": "onChange",
+	//...
+}
+```
+
 ## fieldType and label
 
 - `type` key of each field has been renamed as `fieldType`

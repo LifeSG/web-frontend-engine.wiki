@@ -1,5 +1,67 @@
 # mol-frontend-engine → web-frontend-engine v1
 
+## Removal of schema key and fields as an object
+
+- `schema` key has been removed
+- `fields` key is moved to the top level
+-  `fields` is changed from array to object
+- The key of each field is the `id` of the field
+
+```js
+// old
+{
+	"name": "My Form",
+	"id": "my-form",
+	"schema": {
+		"fields": [
+			{
+				"id": "field-id",
+				//...
+			}
+		]
+	}
+}
+
+// new
+{
+	"name": "My Form",
+	"id": "my-form",
+	"fields": {
+		"field-id": {
+			//...
+		}
+	}
+}
+```
+
+## fieldType and label
+
+- `type` key of each field has been renamed as `fieldType`
+- The values are now in camelCase, please refer to the respective fields in the storybook for more info
+- `title` key has been renamed as `label`
+
+```js
+// old
+{
+	//...
+	{
+		"type": "TEXT",
+		"title": "Name",
+		"id": "my-input",
+		//...
+	}
+}
+// new
+{
+	//...
+	"my-input": {
+		"fieldType": "text",
+		"label": "Name",
+		//...
+	}
+}
+```
+
 ## Validation schema
 
 -   All validation rules are now key-value objects

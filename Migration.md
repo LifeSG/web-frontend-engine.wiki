@@ -52,7 +52,7 @@
 ## fieldType and label
 
 - `type` key of each field has been renamed as `fieldType`
-- The values are now in camelCase, please refer to the respective fields in the storybook for more info
+- The values are now in kebab-case, please refer to the respective fields in the storybook for more info
 - `title` key has been renamed as `label`
 
 ```js

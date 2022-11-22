@@ -162,18 +162,134 @@
 ## ContactNumber
 - Updated `fieldType`
 	- `CONTACTNUMBER` → `contact`
+- Renamed and moved `allowInternationalNumbers` into validation config under `contactNumber`
+- Removed `errorMessage` key, error messages are to be defined in the validation config
+
+```js
+// old
+{
+	"id": "mobileNo",
+	"title": "Mobile number",
+	"type": "CONTACTNUMBER",
+	"allowInternationalNumbers": true,
+	"enableSearch": true,
+	"validation": ["required"],
+	"errorMessage": "Invalid mobile number. Try again."
+}
+
+// new
+{
+	//...
+	"mobileNo": {
+		"fieldType": "contact",
+		"label": "Mobile Number",
+		"enableSearch": true,
+		"validation": [
+			{
+				"contactNumber": {
+					"internationalNumber": true,
+				},
+				"errorMessage": "Invalid mobile number. Try again."
+			},
+		]
+	},
+	//...
+}
+```
 
 ## DateInput
 - Updated `fieldType`
 	- `DATE` → `date`
+- Renamed `noFutureDate` validation rule as `notFuture`
+- Removed `errorMessage` key, error messages are to be defined in the validation config
+
+```js
+// old
+{
+	"id": "date",
+	"title": "Date",
+	"type": "DATE",
+	"validation": ["required", "noFutureDate"],
+	"errorMessage": "Invalid date. Try again.",
+	"useCurrentDate": true,
+}
+
+// new
+{
+	//...
+	"date": {
+		"fieldType": "date",
+		"label": "Date",
+		"useCurrentDate": true,
+		"validation": [
+			{ "required": true },
+			{ "notFuture": true, "errorMessage": "Invalid date. Try again.", }
+		],
+	},
+	//...
+}
+```
 
 ## Select
 - Updated `fieldType`
 	- `SELECT` → `select`
 
+```js
+// old
+{
+	"id": "fruits",
+	"type": "SELECT",
+	"title": "Fruits",
+	"placeholder": "Select one",
+	"options": [
+		{ "label": "Apple", "value": "Apple" },
+		{ "label": "Berry", "value": "Berry" },
+		{ "label": "Cherry", "value": "Cherry" },
+	],
+	"validation": ["required"]
+}
+
+// new
+{
+	//...
+	"fruits": {
+		"fieldType": "select",
+		"label": "Fruits",
+		"options": [
+			{ "label": "Apple", "value": "Apple" },
+			{ "label": "Berry", "value": "Berry" },
+			{ "label": "Cherry", "value": "Cherry" },
+		],
+		"validation": [{ "required": true }]
+	},
+	//...
+}
+```
+
 ## SubmitButton
 - Updated `fieldType`
 	- `SUBMIT` → `submit`
+
+```js
+// old
+{
+	"id": "submit",
+	"type": "SUBMIT",
+	"title": "Submit",
+	"className": "submit",
+}
+
+// new
+{
+	//...
+	"submit": {
+		"fieldType": "submit",
+		"label": "Submit",
+		"className": "submit",
+	},
+	//...
+}
+```
 
 ## TextArea
 - Updated `fieldType`
@@ -244,6 +360,29 @@
 ## TimePicker
 - Updated `fieldType`
 	- `TIME` → `time`
+
+```js
+// old
+{
+	"id": "time",
+	"title": "Time",
+	"type": "TIME",
+	"useCurrentTime": true,
+	"validation": ["required"]
+}
+
+// new
+{
+	//...
+	"time": {
+		label: "Time",
+		fieldType: "time",
+		useCurrentTime: true,
+		"validation": [{ "required": true }]
+	},
+	//...
+}
+```
 
 ## Wrapper
 - Updated `fieldType`

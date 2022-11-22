@@ -102,3 +102,159 @@
 		{ "min": 0, "errorMessage": "my error message" }
 	]
 }
+```
+
+## Prepopulation of values
+- Values can be prepopulated via JSON schema through the new `defaultValues` key
+
+```js
+{
+	//...
+	"fields": {
+		"textfield": {
+			label: "Textfield",
+			fieldType: "text",
+		}
+	},
+	"defaultValues": {
+		"textfield": "Default value",
+	},
+	//...
+}
+```
+
+
+## CheckboxGroup
+- Updated `fieldType`
+	- `CHECKBOX` → `checkbox`
+
+```js
+// old
+{
+	"id": "checkboxes",
+	"title": "Fruits",
+	"type": "CHECKBOX",
+	"options": [
+		{ "label": "Apple", "value": "Apple" },
+		{ "label": "Berry", "value": "Berry" },
+		{ "label": "Cherry", "value": "Cherry" }
+	],
+	"validation": ["required"]
+}
+
+// new
+{
+	//...
+	"checkboxes": {
+		"fieldType": "checkbox",
+		"label": "Fruits",
+		"options": [
+			{ "label": "Apple", "value": "Apple" },
+			{ "label": "Berry", "value": "Berry" },
+			{ "label": "Cherry", "value": "Cherry" }
+		],
+		"validation": [{ "required": true }]
+	},
+	//...
+}
+```
+
+## ContactNumber
+- Updated `fieldType`
+	- `CONTACTNUMBER` → `contact`
+
+## DateInput
+- Updated `fieldType`
+	- `DATE` → `date`
+
+## Select
+- Updated `fieldType`
+	- `SELECT` → `select`
+
+## SubmitButton
+- Updated `fieldType`
+	- `SUBMIT` → `submit`
+
+## TextArea
+- Updated `fieldType`
+	- `TEXTAREA` → `textarea`
+
+```js
+// old
+{
+	"id": "textarea",
+	"title": "Textarea",
+	"type": "TEXTAREA",
+	"resizable": true,
+	"maxLength": 100,
+	"rows": 4,
+	"placeholder": "Required field",
+	"validation": ["required"],
+	"chipTexts": ["Lamp post", "Bus stop", "Foot path", "Void deck"],
+	"chipPosition": "top",
+}
+
+// new
+{
+	//...
+	"textarea": {
+		"label": "Textarea",
+		"fieldType": "textarea",
+		"resizable": true,
+		"maxLength": 100,
+		"rows": 4,
+		"placeholder": "Required field",
+		"validation": [{ "required": true }],
+		"chipTexts": ["Pill 1", "Pill 2", "Pill 3"],
+		"chipPosition": "bottom"
+	},
+	//...
+}
+```
+
+## Textfield (Text, email, number)
+- Updated `fieldType`
+	- `TEXT` → `text`
+	- `NUMBER` → `number`
+	- `EMAIL` → `email`
+
+```js
+// old
+{
+	"id": "textfield",
+	"title": "Textfield",
+	"type": "TEXT",
+	"placeholder": "Required field",
+	"validation": ["required"]
+}
+
+// new
+{
+	//...
+	"textfield": {
+		"label": "Textfield",
+		"fieldType": "text",
+		"placeholder": "Required field",
+		"validation": [{ "required": true }]
+	},
+	//...
+}
+```
+
+## TimePicker
+- Updated `fieldType`
+	- `TIME` → `time`
+
+## Wrapper
+- Updated `fieldType`
+	- `DIV` → `div`
+	- `SPAN` → `span`
+	- `SECTION` → `section`
+	- `HEADER` → `header`
+	- `FOOTER` → `footer`
+	- `H1` → `h1`
+	- `H2` → `h2`
+	- `H3` → `h3`
+	- `H4` → `h4`
+	- `H5` → `h5`
+	- `H6` → `h6`

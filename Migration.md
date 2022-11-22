@@ -258,3 +258,41 @@
 	- `H4` → `h4`
 	- `H5` → `h5`
 	- `H6` → `h6`
+- Removed `label` key
+- `children` is changed from array to object similiar to `fields` key
+	- The key of each field is the `id` of the field
+
+```js
+// old
+{
+	"id": "wrapper",
+	"className": "col",
+	"title": "",
+	"type": "DIV",
+	"children": [
+		{
+			"id": "textfield",
+			"title": "Textfield",
+			"type": "TEXT",
+			"validation": ["required"],
+		},
+	],
+}
+
+// new
+{
+	//...
+	"wrapper": {
+		"fieldType": "div",
+		"className": "col",
+		"children": {
+          "textfield": {
+            "label": "Textfield",
+			"fieldType": "text",
+			"validation": [{ "required": true }]
+          }
+        },
+	},
+	//...
+}
+```

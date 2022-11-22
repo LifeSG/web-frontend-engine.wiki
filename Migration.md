@@ -286,12 +286,12 @@
 		"fieldType": "div",
 		"className": "col",
 		"children": {
-          "textfield": {
-            "label": "Textfield",
-			"fieldType": "text",
-			"validation": [{ "required": true }]
-          }
-        },
+			"textfield": {
+				"label": "Textfield",
+				"fieldType": "text",
+				"validation": [{ "required": true }]
+			}
+		},
 	},
 	//...
 }

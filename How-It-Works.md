@@ -1,4 +1,4 @@
-# Render Logic
+# Render
 
 In a nutshell, the Frontend Engine renders the form according to the JSON schema passed through the `data` prop. It will iterate through the `fields` key to render each field / element in the form.
 
@@ -53,3 +53,5 @@ setFieldValidationConfig("myField1", Yup.string(), [{ required: true }, { max: 5
 ## buildSchema
 
 Every time the `formValidationConfig` changes, `useValidationSchema` will refresh the Yup validation schema by calling `buildSchema()`, which will loop through the validation config to generate the Yup validation schema accordingly. Thereafter, the schema is passed to `react-hook-form` to be used for validation.
+
+# Conditional Render

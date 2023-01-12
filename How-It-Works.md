@@ -2,6 +2,8 @@
 
 In a nutshell, the Frontend Engine renders the form according to the JSON schema passed through the `data` prop. It will iterate through the `fields` key to render each field / element in the form.
 
+<img src="https://user-images.githubusercontent.com/60728851/212075850-60c814fd-e88e-4b0a-bf6e-efe880d3cfc2.png" alt="Frontend Engine render flow" width="600" />
+
 The bulk of the rendering logic is in the [Wrapper](https://designsystem.life.gov.sg/web-frontend-engine/index.html?path=/story/element-wrapper--default) component. The child is wrapped within a `ConditionalRender` which handles the conditional rendering logic.
 
 Next the wrapper identifies if the child is a field or an element:
@@ -16,3 +18,38 @@ Next the wrapper identifies if the child is a field or an element:
     -   Note: `Wrapper` is also considered an `element`
 
 If the child is a `Wrapper`, it will go through the rendering flow again by iterating through its children.
+
+# Validation
+
+Frontend Engine relies on [Yup](https://github.com/jquense/yup) to generates the validation schema for react-hook-form to use. For Frontend Engine's JSON schema, each field comes with the `validation` config which is converted to the Yup schema.
+
+<img src="https://user-images.githubusercontent.com/60728851/212075919-7b1fcc18-d152-457f-81b8-146337aedd64.png" alt="Frontend Engine validation" width="600" />
+
+## YupProvider / useValidationSchema
+
+The `YupProvider` is what holds and manipulates the `formValidationConfig`. The `formValidationConfig` is a key-value object that contains the Yup type and validation rules of each field.
+
+```ts
+// sample formValidationConfig
+// these are added through setFieldValidationConfig()
+{
+	myField1: {
+		schema: Yup.string(),
+		validationRules: [ { required: true }, { max: 5, errorMessage: "Max. 5 characters" } ]
+	},
+	myField2: {
+		schema: Yup.number(),
+		validationRules: [ { required: true }, { min: 5, errorMessage: "Min. value of 5" } ]
+	}
+}
+```
+
+The config and methods are exposed through the `useValidationSchema` hook for each field to use. Every time a field is added, it will add to the validation config.
+
+```ts
+setFieldValidationConfig("myField1", Yup.string(), [{ required: true }, { max: 5, errorMessage: "Max. 5 characters" }]);
+```
+
+## buildSchema
+
+Every time the `formValidationConfig` changes, `useValidationSchema` will refresh the Yup validation schema by calling `buildSchema()`, which will loop through the validation config to generate the Yup validation schema accordingly. Thereafter, the schema is passed to `react-hook-form` to be used for validation.

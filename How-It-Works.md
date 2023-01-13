@@ -61,3 +61,11 @@ Conditional rendering is managed by the `ConditionalRenderer` component. Each co
 1. Format the `showIf` key. (which is structured the same way as the `validation`)
 2. Convert it to a Yup schema via `buildSchema()`
 3. Runs the Yup schema through validation to determine whether to render the component or not.
+
+# Image Upload
+
+<img src="https://user-images.githubusercontent.com/60728851/212271043-443ea64c-3769-4c7d-8361-36d63308d157.png" alt="Image upload components" width="1000" />
+
+<img src="https://user-images.githubusercontent.com/60728851/212271377-d377f4d8-54bf-43ec-9cb9-9d5dd8c12428.png" alt="Flow of statuses" width="700" />
+
+

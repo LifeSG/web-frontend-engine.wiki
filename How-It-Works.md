@@ -64,8 +64,25 @@ Conditional rendering is managed by the `ConditionalRenderer` component. Each co
 
 # Image Upload
 
+The image upload component is able to handle inputs, annotation and upload to an endpoint specified. The underlying components are separated in a few groups:
+
 <img src="https://user-images.githubusercontent.com/60728851/212271043-443ea64c-3769-4c7d-8361-36d63308d157.png" alt="Image upload components" width="1000" />
 
+### ImageProvider
+Shares images and error states and its respective methods between all the children.
+
+### ImageManager
+A render-less component to manage all the images, its purpose is to ensures the images progress through the various statuses up till uploaded.
+
+### ImageInput
+Offers drag & drop insertion of images as well as allow user to bring up the file dialog to select images to add. It also renders all the added images and their details.
+
+### ImageReview
+It is the modal that will appear after adding an image (if `editImage=true`), this component handles everything the modal offers like adding / editing / deleting of images.
+
+## Image Statuses
 <img src="https://user-images.githubusercontent.com/60728851/212271377-d377f4d8-54bf-43ec-9cb9-9d5dd8c12428.png" alt="Flow of statuses" width="700" />
 
-
+The diagram above illustrates how the various image statuses will transition. 
+- Images can be added via input or injected through schema
+- Depending on the `editImage` key, images can be recompressed

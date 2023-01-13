@@ -1,3 +1,5 @@
+**Note: This page explains the inner workings of the library and is meant for engineers who want to contribute to the library. If you will like to find out how to use the library, please visit the [storybook site](https://designsystem.life.gov.sg/web-frontend-engine/index.html).**
+
 # Render
 
 In a nutshell, the Frontend Engine renders the form according to the JSON schema passed through the `data` prop. It will iterate through the `fields` key to render each field / element in the form.

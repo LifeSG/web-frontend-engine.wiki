@@ -123,6 +123,34 @@
 }
 ```
 
+## Alert
+- Updated `fieldType`
+	- `ALERT` → `alert`
+- Removed `label` key
+- Renamed `alertType` as `type`
+
+```js
+// old
+{
+	"id": "alert",
+	"title": "",
+	"type": "ALERT",
+	"alertType": "warning",
+	"children": "Hello world"
+}
+
+// new
+{
+	//...
+	"alert": {
+		"fieldType": "alert",
+		"type": "warning",
+		"children": "Hello world"
+	},
+	//...
+}
+```
+
 
 ## CheckboxGroup
 - Updated `fieldType`
@@ -328,10 +356,38 @@
 }
 ```
 
+## Text
+- Updated `fieldType`
+	- `TEXTBODY` → `text-body`
+- Removed `label` key
+- `children` is changed from accepting `ReactNode` to `string` or `string[]` or other text field types
+
+```js
+// old
+{
+	"id": "text",
+	"className": "col",
+	"title": "",
+	"type": "TEXTBODY",
+	"children": "Hello world"
+}
+
+// new
+{
+	//...
+	"text": {
+		"fieldType": "text-body",
+		"className": "col",
+		"children": "Hello world"
+	},
+	//...
+}
+```
+
 ## Textfield (Text, email, number)
 - Updated `fieldType`
 	- `TEXT` → `text`
-	- `NUMBER` → `number`
+	- `NUMBER` → `numeric`
 	- `EMAIL` → `email`
 
 ```js

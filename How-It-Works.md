@@ -55,3 +55,9 @@ setFieldValidationConfig("myField1", Yup.string(), [{ required: true }, { max: 5
 Every time the `formValidationConfig` changes, `useValidationSchema` will refresh the Yup validation schema by calling `buildSchema()`, which will loop through the validation config to generate the Yup validation schema accordingly. Thereafter, the schema is passed to `react-hook-form` to be used for validation.
 
 # Conditional Render
+
+Conditional rendering is managed by the `ConditionalRenderer` component. Each component in Frontend Engine is wrapped within one. The way the ConditionalRenderer handles conditional rendering is similar to how validation is handled:
+
+1. Format the `showIf` key. (which is structured the same way as the `validation`)
+2. Convert it to a Yup schema via `buildSchema()`
+3. Runs the Yup schema through validation to determine whether to render the component or not.

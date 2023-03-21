@@ -10,7 +10,12 @@
   - Added `setErrors()` method to set error messages per field
   - Added descriptive warnings for rules that do not exist
   - Added support for min and max date validation to date field
-- Fields with `options` will now update the selected values when the schema changes
+- Fields with `options` will now update the selected values when the schema changes, this applies to:
+  - checkbox-group
+  - chips
+  - multi-select
+  - radio-button
+  - select
 - Added option to disable submit button if there are invalid fields
 - Added `setValue()` method to manually set each field's value
 

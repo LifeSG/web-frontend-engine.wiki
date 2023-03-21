@@ -5,11 +5,21 @@
   - Use `max` or `length` validation rule instead
 - Removed `multi` key from `chips` field
   - Use `max` or `length` validation rule instead
+- Validation config
+  - Added option to do soft validation for any validation rule by specifying `{soft: true}`
+  - Added `setErrors()` method to set error messages per field
 - Added descriptive warnings for rules that do not exist
+- Added support for min and max date validation to date field
+- Fields with `options` will now update the selected values when the schema changes
+- Added option to disable submit button if there are invalid fields
+- Added `setValue()` method to manually set each field's value
 
 ## 🐞 Bug fixes
 - Fixed conditional rendering to infer the source field type correctly
 - Removed erroneous values from storybook source code view
+- Updated chips textarea id to {chips id}-textarea
+- Fixed select field to display correct label based on `defaultValues`
+- Fixed parsing and validating of dates if a different date format is specified
 
 # v1.0.0-alpha.1
 

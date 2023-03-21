@@ -1,7 +1,7 @@
 # v1.0.0-alpha.2
 
 ## 🎉 New features
-- Removed `maxLength` key from `text`, `numeric` and `textarea` fields
+- Removed `maxLength` key from `text`, `email` and `textarea` fields
   - Use `max` or `length` validation rule instead
 - Removed `multi` key from `chips` field
   - Use `max` or `length` validation rule instead

@@ -1,4 +1,127 @@
-# mol-frontend-engine → web-frontend-engine v1
+# web-frontend-engine v1.0.0-alpha.1 → web-frontend-engine v1.0.0-alpha.3
+
+## Structural changes
+- `fields` has been renamed as `sections` to cater to beyond form fields
+- `fieldType` has been renamed as `uiType` to cater to beyond form fields
+- `sections` can only render `section` uiType, whereas `section` can render other uiType
+- the old `section` field type ceases to exist, please do not use it as a generic HTML wrapper anymore
+```js
+// old
+{
+	"name": "My Form",
+	"id": "my-form",
+	"fields": {
+		"myField1": {
+			"fieldType": "radio",
+			//...
+		},
+		"myWrapper": {
+			"fieldType": "section",
+			"children": {
+				"myField2": {
+					"fieldType": "radio",
+					//...
+				},
+			}
+		}
+	}
+}
+
+// new
+{
+	"name": "My Form",
+	"id": "my-form",
+	"sections": { // sections instead of fields
+		"mySection": {
+			"uiType": "section", // this must be section
+			"children": {
+				"myField1": {
+					"uiType": "radio", // uiType instead of fieldType
+					//...
+				},
+				"myWrapper": {
+					"uiType": "div", // div instead of section
+					"children": {
+						"myField2": {
+							"uiType": "radio",
+							//...
+						},
+					}
+				}
+			}
+		}
+	}
+}
+```
+
+## Update of uiType values
+- Some ui types have been renamed:
+	- text → text-field
+	- email → email-field
+	- numeric → numeric-field
+	- date → date-field
+	- time → time-field
+	- contact → contact-field
+
+```js
+// old
+{
+	"myTextField": {
+		"uiType": "text",
+		//...
+	},
+	"myEmailField": {
+		"uiType": "email",
+		//...
+	},
+	"myNumericField": {
+		"uiType": "numeric",
+		//...
+	},
+	"myDateField": {
+		"uiType": "date",
+		//...
+	},
+	"myTimeField": {
+		"uiType": "time",
+		//...
+	},
+	"myContactField": {
+		"uiType": "contact",
+		//...
+	}
+}
+
+// new
+{
+	"myTextField": {
+		"uiType": "text-field",
+		//...
+	},
+	"myEmailField": {
+		"uiType": "email-field",
+		//...
+	},
+	"myNumericField": {
+		"uiType": "numeric-field",
+		//...
+	},
+	"myDateField": {
+		"uiType": "date-field",
+		//...
+	},
+	"myTimeField": {
+		"uiType": "time-field",
+		//...
+	},
+	"myContactField": {
+		"uiType": "contact-field",
+		//...
+	}
+}
+```
+
+# mol-frontend-engine → web-frontend-engine v1.0.0-alpha.1
 
 ## Removal of schema key and update fields as an object
 

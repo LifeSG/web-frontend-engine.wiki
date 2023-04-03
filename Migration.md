@@ -1,4 +1,4 @@
-# web-frontend-engine v1.0.0-alpha.1 → web-frontend-engine v1.0.0-alpha.3
+# v1.0.0-alpha.1 → v1.0.0-alpha.3
 
 ## Structural changes
 - `fields` has been renamed as `sections` to cater to beyond form fields

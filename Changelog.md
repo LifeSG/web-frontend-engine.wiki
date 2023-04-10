@@ -1,3 +1,13 @@
+# v1.0.0-alpha.3 (Draft)
+
+## 🎉 New features
+- Revamped JSON schema
+- Storybook integration with actions
+
+## 🐞 Bug fixes
+- Fixed bug with not removing validation schema for components nested in conditionally hidden components
+- Fixed to allow storybook controls to reflect changes in canvas
+
 # v1.0.0-alpha.2
 
 ## 🎉 New features

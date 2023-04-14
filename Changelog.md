@@ -1,4 +1,4 @@
-# v1.0.0-alpha.3 (Draft)
+# v1.0.0-alpha.3
 
 ## 🎉 New features
 - Revamped JSON schema

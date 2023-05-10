@@ -9,7 +9,7 @@
   - Ability to disable specific option
   - New toggle style via `customOptions.styleType="toggle"`
 - Filter, filter checkbox and filter item
-- Unit number field
+- Unit number
 - Radio
   - Ability to disable specific option
 - Reset

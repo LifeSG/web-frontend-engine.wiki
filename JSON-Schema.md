@@ -11,85 +11,55 @@ This is a living document to record various thoughts / considerations / attempts
 ```json
 {
 	"id": "my-form",
-	"validationMode": "onSubmit",
+	"validationMode": "onTouched",
 	"revalidationMode": "onChange",
-	"fields": {
-		"my-name": {
-			"fieldType": "text",
-			"label": "Name",
-			"className": "my-class-name",
-			"validation": [
-				{
-					"required": true,
-					"errorMessage": "My optional error message"
-				}
-			]
-		},
-		"my-age": {
-			"fieldType": "number",
-			"label": "Age",
-			"validation": [
-				{
-					"required": true
-				},
-				{
-					"min": 1,
-					"errorMessage": "Min. 1 year old"
-				}
-			]
-		},
-		"my-wrapper": {
-			"fieldType": "div",
-			"className": "col-2",
-			"children": {
-					"my-text": {
-						"fieldType": "text",
-						"label": "Something",
-						"className": "my-css-class",
-						"validation": [
-							{
-								"required": true
-							}
-						]
+	"sections": {
+		"my-section": {
+			"my-name": {
+				"uiType": "text-field",
+				"label": "Name",
+				"className": "my-class-name",
+				"validation": [
+					{
+						"required": true,
+						"errorMessage": "My optional error message"
+					},
+					{
+						"max": 25,
+						"errorMessage": "Max 25 characters"
 					}
-			}
-			
-		},
-		"my-image-upload": {
-			"fieldType": "imageUpload",
-			"label": "Provide photos of the issue",
-			"description": "Max 3 photos",
-			"compress": true,
-			"dimensions": {
-				"width": 1000,
-				"height": 1000
+				]
 			},
-			"editImage": true,
-			"outputType": "jpg",
-			"uploadOnAddingFile": {
-				"method": "post",
-				"url": "https://www.my.domain/endpoint"
+			"my-age": {
+				"uiType": "number-field",
+				"label": "Age",
+				"validation": [
+					{
+						"required": true
+					},
+					{
+						"min": 1,
+						"errorMessage": "Min. 1 year old"
+					}
+				]
 			},
-			"validation": [
-				{
-					"required": true
-				},
-				{
-					"max": 3,
-					"errorMessage": "Max 3 files"
-				},
-				{
-					"maxSizeInKb": 330
-				},
-				{
-					"accepts": [
-						"jpg",
-						"png",
-						"heic"
-					],
-					"errorMessage": "My optional error message"
+			"my-wrapper": {
+				"uiType": "div",
+				"className": "col-2",
+				"children": {
+						"my-text": {
+							"uiType": "text-field",
+							"label": "Something",
+							"className": "my-css-class",
+							"validation": [
+								{
+									"required": true
+								}
+							]
+						}
 				}
-			]
+				
+			}
 		}
 	}
 }
@@ -119,22 +89,22 @@ For developers when developing new fields and need to define keys for the field,
 
 ## Keys that prevent submission
 
-Certain fields can have keys that prevent submission. These can be considered validation logic and should be included as part of validation array. E.g. image upload can define max acceptable filesize and should be within `validation`.
+Certain fields can have keys that prevent submission. These can be considered validation logic and should be included as part of validation array. E.g. text field can define max characters and should be within `validation`.
 
 ```js
 // bad
 {
-	"fieldType": "imageUpload",
-	"maxSizeInKb": 330
+	"uiType": "text-field",
+	"maxLength": 25
 	
 }
 // good
 {
-	"fieldType": "imageUpload",
+	"uiType": "text-field",
 	"validation": [
 		{
-			"maxSizeInKb": 330,
-			"errorMessage": "Filesize exceeds 330kb"
+			"max": 25,
+			"errorMessage": "Max 25 characters"
 		}
 	]
 }

@@ -67,7 +67,7 @@ This is a living document to record various thoughts / considerations / attempts
 
 ## Unique key for each field
 
-`fields` is an object by design and each individual field requires an unique key as a result. The key doubles as the id of the field and is used internally as the identifier of the field instance.
+`sections` is an object by design and each individual field requires an unique key as a result. The key doubles as the id of the field and is used internally as the identifier of the field instance.
 
 ## Field key naming considerations
 
@@ -76,13 +76,13 @@ For developers when developing new fields and need to define keys for the field,
 ```js
 // bad
 {
-	"fieldType": "myField",
+	"uiType": "my-field",
 	"alt": "a value not intended for the alt tag" // alt is a valid HTML attribute
 	
 }
 // good
 {
-	"fieldType": "imageUpload",
+	"uiType": "my-field",
 	"somethingElse": "a value not intended for the alt tag"
 }
 ```

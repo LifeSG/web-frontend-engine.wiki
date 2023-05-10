@@ -1,3 +1,25 @@
+# v1.0.0-alpha.4 (Draft)
+
+## 🎉 New features
+- Checkbox
+  - Ability to disable specific option
+  - New toggle style via `customOptions.styleType="toggle"`
+  - New `none` option for users to pick none of the options offered
+- Chips
+  - Ability to disable specific option
+  - New toggle style via `customOptions.styleType="toggle"`
+- Filter, filter checkbox and filter item
+- Unit number field
+- Radio
+  - Ability to disable specific option
+- Reset
+  - New reset button
+  - Added `reset()` method to FrontendEngine component
+- Changed default validationMode to onTouched
+
+## 🐞 Bug fixes
+- Ensure `text-field`, `email-field` and `number-field` use the correct input type
+
 # v1.0.0-alpha.3
 
 ## 🎉 New features

@@ -14,7 +14,7 @@
   - Ability to disable specific option
 - Reset
   - New reset button
-  - Added `reset()` method to FrontendEngine component
+  - New `reset()` method in FrontendEngine component
 - Changed default validationMode to onTouched
 
 ## 🐞 Bug fixes

@@ -8,13 +8,16 @@
 - Chips
   - Ability to disable specific option
   - New toggle style via `customOptions.styleType="toggle"`
+- Contact
+  - Fixed country according to validation schema
+  - `country` renamed as `defaultCountry`
 - Filter, filter checkbox and filter item
-- Unit number
 - Radio
   - Ability to disable specific option
 - Reset
   - New reset button
   - New `reset()` method in FrontendEngine component
+- Unit number
 - Changed default validationMode to onTouched
 
 ## 🐞 Bug fixes

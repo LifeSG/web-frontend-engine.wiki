@@ -1,4 +1,4 @@
-# v1.0.0-alpha.4 (Draft)
+# v1.0.0-alpha.4
 
 ## 🎉 New features
 - Checkbox

@@ -18,6 +18,7 @@
   - New reset button
   - New `reset()` method in FrontendEngine component
 - Unit number
+- Bumped @lifesg/react-design-system dependency to v1.0.2
 - Changed default validationMode to onTouched
 
 ## 🐞 Bug fixes

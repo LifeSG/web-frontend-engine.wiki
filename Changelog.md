@@ -1,3 +1,18 @@
+# v1.0.0-alpha.5 (Draft)
+
+## 🎉 New features
+- Radio image button
+- Ability to prevent copy & paste and drag & drop to text-field, email-field and numeric-field
+
+## 🐞 Bug fixes
+- Fixed date-field to revert to use default value / current date on reset
+- Fixed default value and reset behaviours for chips
+  - Ability to set default value for chips with textarea
+  - Correct reset behaviour for chips with textarea
+- Ensure textarea can clear value on reset
+- Fixed time-field to revert to use default value / current time on reset
+- Ensure checkbox and radio button use the correct font
+
 # v1.0.0-alpha.4
 
 ## 🎉 New features

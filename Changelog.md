@@ -1,4 +1,4 @@
-# v1.0.0-alpha.5 (Draft)
+# v1.0.0-alpha.5
 
 ## 🎉 New features
 - Radio image button
@@ -17,6 +17,7 @@
 - Ensure textarea can clear value on reset
 - Fixed time-field to revert to use default value / current time on reset
 - Ensure checkbox and radio button use the correct font
+- Ensure error states are reflected in all components
 
 # v1.0.0-alpha.4
 

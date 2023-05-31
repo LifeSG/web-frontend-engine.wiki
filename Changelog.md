@@ -3,6 +3,11 @@
 ## 🎉 New features
 - Radio image button
 - Ability to prevent copy & paste and drag & drop to text-field, email-field and numeric-field
+- Image upload field
+- Event listener
+  - Ability to register listeners for events emitted by fields
+  - Events are currently only available for image upload
+- Bumped @lifesg/react-design-system dependency to v1.1.0-canary.1
 
 ## 🐞 Bug fixes
 - Fixed date-field to revert to use default value / current date on reset

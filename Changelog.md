@@ -1,4 +1,4 @@
-# v1.0.0-alpha.6 (Draft)
+# v1.0.0-alpha.6
 
 ## 🎉 New features
 - Range select field

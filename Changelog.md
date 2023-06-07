@@ -7,7 +7,6 @@
 
 ## 🐞 Bug fixes
 - Ensure classNames render in radio button wrappers
-- Fixed event listener initialisation 
 - Fixed error states
 
 

@@ -1,3 +1,16 @@
+# v1.0.0-alpha.6 (Draft)
+
+## 🎉 New features
+- Range select field
+- Switch field
+- `onSubmitError` callback prop for FrontendEngine
+
+## 🐞 Bug fixes
+- Ensure classNames render in radio button wrappers
+- Fixed event listener initialisation 
+- Fixed error states
+
+
 # v1.0.0-alpha.5
 
 ## 🎉 New features

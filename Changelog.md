@@ -7,7 +7,6 @@
 
 ## 🐞 Bug fixes
 - Ensure classNames render in radio button wrappers
-- Fixed error states
 - Resolved validation error when numeric field is cleared
 - Fixed layout issues when chips exceed the component width
 

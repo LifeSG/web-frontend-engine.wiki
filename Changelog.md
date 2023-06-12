@@ -1,4 +1,4 @@
-# v1.0.0-alpha.7 (Draft)
+# v1.0.0-alpha.7
 
 ## 🐞 Bug fixes
 - Updated empty value check to accept boolean values

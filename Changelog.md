@@ -2,6 +2,7 @@
 
 ## 🐞 Bug fixes
 - Updated empty value check to accept boolean values
+- Temporarily use `@lifesg/react-design-system` as a dependency instead of peer dependency to resolve conflicts with v2
 
 # v1.0.0-alpha.6
 

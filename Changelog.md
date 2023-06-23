@@ -1,4 +1,4 @@
-# v1.0.0-alpha.8 (Draft)
+# v1.0.0-alpha.8
 
 ## 🐞 Bug fixes
 - Increased `chips` bottom margin to 16px / 1rem

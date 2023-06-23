@@ -3,7 +3,7 @@
 ## 🐞 Bug fixes
 - Increased `chips` bottom margin to 16px / 1rem
 - General layout tweaks to `image-upload` field
-- Enable submit button in `invalid-form` mode when form is pre-filled with valid values
+- For submit button in `invalid-form` mode, enable it on mount when the form is pre-filled with valid values
 - Ensure conditionally rendered fields are rendered if pre-filled values fulfil conditions
 - Fixed SSR error with `image-upload`
 

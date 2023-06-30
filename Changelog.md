@@ -1,3 +1,12 @@
+# v1.0.0-alpha.9
+
+## 🎉 New features
+- Location field
+
+## 🐞 Bug fixes
+- Use semi-bold weight for `image-upload` label
+- `onChange` event now fires the correct `isValid` flag when form is pre-filled
+
 # v1.0.0-alpha.8
 
 ## 🐞 Bug fixes

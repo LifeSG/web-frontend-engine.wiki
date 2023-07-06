@@ -15,38 +15,40 @@ This is a living document to record various thoughts / considerations / attempts
 	"revalidationMode": "onChange",
 	"sections": {
 		"my-section": {
-			"my-name": {
-				"uiType": "text-field",
-				"label": "Name",
-				"className": "my-class-name",
-				"validation": [
-					{
-						"required": true,
-						"errorMessage": "My optional error message"
-					},
-					{
-						"max": 25,
-						"errorMessage": "Max 25 characters"
-					}
-				]
-			},
-			"my-age": {
-				"uiType": "number-field",
-				"label": "Age",
-				"validation": [
-					{
-						"required": true
-					},
-					{
-						"min": 1,
-						"errorMessage": "Min. 1 year old"
-					}
-				]
-			},
-			"my-wrapper": {
-				"uiType": "div",
-				"className": "col-2",
-				"children": {
+			"uiType": "section",
+			"children": {
+				"my-name": {
+					"uiType": "text-field",
+					"label": "Name",
+					"className": "my-class-name",
+					"validation": [
+						{
+							"required": true,
+							"errorMessage": "My optional error message"
+						},
+						{
+							"max": 25,
+							"errorMessage": "Max 25 characters"
+						}
+					]
+				},
+				"my-age": {
+					"uiType": "number-field",
+					"label": "Age",
+					"validation": [
+						{
+							"required": true
+						},
+						{
+							"min": 1,
+							"errorMessage": "Min. 1 year old"
+						}
+					]
+				},
+				"my-wrapper": {
+					"uiType": "div",
+					"className": "col-2",
+					"children": {
 						"my-text": {
 							"uiType": "text-field",
 							"label": "Something",
@@ -57,8 +59,8 @@ This is a living document to record various thoughts / considerations / attempts
 								}
 							]
 						}
+					}
 				}
-				
 			}
 		}
 	}

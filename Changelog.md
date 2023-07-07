@@ -1,3 +1,11 @@
+# v1.0.0-alpha.10 (Draft)
+
+## 🎉 New features
+- Now using `@lifesg/react-design-system v1.1.2`
+
+## 🐞 Bug fixes
+- Non-submit buttons no longer cause a form submission on click
+
 # v1.0.0-alpha.9
 
 ## 🎉 New features

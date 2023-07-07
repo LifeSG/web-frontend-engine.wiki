@@ -1,4 +1,4 @@
-# v1.0.0-alpha.10 (Draft)
+# v1.0.0-alpha.10
 
 ## 🎉 New features
 - Now using `@lifesg/react-design-system v1.1.2`

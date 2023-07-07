@@ -5,6 +5,7 @@
 
 ## 🐞 Bug fixes
 - Non-submit buttons no longer cause a form submission on click
+- Allow emptying of `contact-field` when it has a default value
 
 # v1.0.0-alpha.9
 

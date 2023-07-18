@@ -1,3 +1,13 @@
+# v1.0.0-alpha.11 (Draft)
+
+## 🎉 New features
+- Location field
+  - Retries up to twice when getting current location
+  - new `locationModalStyles` schema to style location modal
+
+## 🐞 Bug fixes
+- Fixed stack trace in OneMap errors
+
 # v1.0.0-alpha.10
 
 ## 🎉 New features

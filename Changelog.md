@@ -1,4 +1,4 @@
-# v1.0.0-alpha.11 (Draft)
+# v1.0.0-alpha.11
 
 ## 🎉 New features
 - Location field

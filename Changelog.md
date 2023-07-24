@@ -1,3 +1,11 @@
+# v1.0.0-alpha.x (Design System v2) (Draft)
+## 🎉 New features
+- Switch to use Design System v2
+- Date field
+  - New `excludedDates` validation rules to disable specific dates
+  - `future`, `past`, `notFuture`, `notPast`, `minDate`, `maxDate` rules now disable invalid dates 
+  - New `allowDisabledSelection` option to allow selecting disabled dates
+
 # v1.0.0-alpha.12 (Draft)
 
 ## 🎉 New features

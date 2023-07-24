@@ -1,3 +1,11 @@
+# v1.0.0-alpha.12 (Draft)
+
+## 🎉 New features
+- New `overrides` key as a dedicated key to apply field schema properties on-the-fly over the schema without modifying `sections`
+
+## 🐞 Bug fixes
+- Prevent mutation of `defaultValues` by `FrontendEngine`
+
 # v1.0.0-alpha.11
 
 ## 🎉 New features

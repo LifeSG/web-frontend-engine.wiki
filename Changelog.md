@@ -13,7 +13,7 @@
 
 ## 🐞 Bug fixes
 - Prevent mutation of `defaultValues` by `FrontendEngine`
-- Fixed unnecessary error modal in location field when clicking map multiple times
+- Fixed errant error modal in location field when clicking on map multiple times
 
 # v1.0.0-alpha.11
 

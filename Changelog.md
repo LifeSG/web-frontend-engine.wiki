@@ -6,6 +6,11 @@
   - `future`, `past`, `notFuture`, `notPast`, `minDate`, `maxDate` rules now disable invalid dates 
   - New `allowDisabledSelection` option to allow selecting disabled dates
 
+# v1.0.0-alpha.14
+
+## 🐞 Bug fixes
+- Fix SSR error introduced in alpha.13
+
 # v1.0.0-alpha.13
 
 ## 🎉 New features

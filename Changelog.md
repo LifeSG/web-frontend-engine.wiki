@@ -6,7 +6,7 @@
   - `future`, `past`, `notFuture`, `notPast`, `minDate`, `maxDate` rules now disable invalid dates 
   - New `allowDisabledSelection` option to allow selecting disabled dates
 
-# v1.0.0-alpha.12
+# v1.0.0-alpha.13
 
 ## 🎉 New features
 - New `overrides` key as a dedicated key to apply field schema properties on-the-fly over the schema without modifying `sections`
@@ -15,6 +15,9 @@
 ## 🐞 Bug fixes
 - Prevent mutation of `defaultValues` by `FrontendEngine`
 - Fixed errant error modal in location field when clicking on map multiple times
+
+# v1.0.0-alpha.12
+- Please ignore this version as it does not contain all the changes
 
 # v1.0.0-alpha.11
 

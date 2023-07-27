@@ -6,10 +6,11 @@
   - `future`, `past`, `notFuture`, `notPast`, `minDate`, `maxDate` rules now disable invalid dates 
   - New `allowDisabledSelection` option to allow selecting disabled dates
 
-# v1.0.0-alpha.12 (Draft)
+# v1.0.0-alpha.12
 
 ## 🎉 New features
 - New `overrides` key as a dedicated key to apply field schema properties on-the-fly over the schema without modifying `sections`
+- Location field now defaults address to `Pin location {lat}, {lng}` if reverse geocoding yields no formatted address
 
 ## 🐞 Bug fixes
 - Prevent mutation of `defaultValues` by `FrontendEngine`

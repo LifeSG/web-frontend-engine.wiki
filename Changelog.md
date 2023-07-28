@@ -1,10 +1,19 @@
 # v1.0.0-alpha.x (Design System v2) (Draft)
+
 ## 🎉 New features
 - Switch to use Design System v2
 - Date field
   - New `excludedDates` validation rules to disable specific dates
   - `future`, `past`, `notFuture`, `notPast`, `minDate`, `maxDate` rules now disable invalid dates 
   - New `allowDisabledSelection` option to allow selecting disabled dates
+
+# v1.0.0-alpha.15
+
+## 🎉 New features
+- Add colon (`:`) to the format of a generic location-field address `Pin location: {lat}, {lng}`
+
+## 🐞 Bug fixes
+- Fix location-field errors with parsing `Pin location: {lat}, {lng}` addresses
 
 # v1.0.0-alpha.14
 

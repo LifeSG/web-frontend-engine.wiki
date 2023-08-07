@@ -2,6 +2,7 @@
 
 ## 🎉 New features
 - Switch to use Design System v2
+- Revert to using design system as peer dependency
 - Date field
   - New `excludedDates` validation rules to disable specific dates
   - `future`, `past`, `notFuture`, `notPast`, `minDate`, `maxDate` rules now disable invalid dates 

@@ -1,4 +1,4 @@
-# v1.0.0-alpha.x (Design System v2) (Draft)
+# v1.0.0-alpha.16 (Draft)
 
 ## 🎉 New features
 - Switch to use Design System v2
@@ -7,6 +7,12 @@
   - New `excludedDates` validation rules to disable specific dates
   - `future`, `past`, `notFuture`, `notPast`, `minDate`, `maxDate` rules now disable invalid dates 
   - New `allowDisabledSelection` option to allow selecting disabled dates
+
+## 🐞 Bug fixes
+- Contact field
+  - Prepend country code if not provided in defaultValues
+  - Switch to country if defaultValues use a different country code
+  - Ignore defaultValues if the country code does not match for fixed countries
 
 # v1.0.0-alpha.15
 

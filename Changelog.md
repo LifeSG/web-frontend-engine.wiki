@@ -13,6 +13,8 @@
   - Prepend country code if not provided in defaultValues
   - Switch to country if defaultValues use a different country code
   - Ignore defaultValues if the country code does not match for fixed countries
+- Filter
+  - Clear button now clears filter values regardless of defaultValues
 
 # v1.0.0-alpha.15
 

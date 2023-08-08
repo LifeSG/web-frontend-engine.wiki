@@ -1,4 +1,4 @@
-# v1.0.0-alpha.16 (Draft)
+# v1.0.0-alpha.16
 
 ## 🎉 New features
 - Switch to use Design System v2

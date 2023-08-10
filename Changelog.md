@@ -1,3 +1,8 @@
+# v1.0.0-alpha.17 (Draft)
+
+## 🎉 New features
+- `restoreMode` to control how conditionally rendered field gets populated when it is shown again
+
 # v1.0.0-alpha.16
 
 ## 🎉 New features

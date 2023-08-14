@@ -3,6 +3,10 @@
 ## 🎉 New features
 - `restoreMode` to control how conditionally rendered field gets populated when it is shown again
 
+## 🐞 Bug fixes
+- Location field
+ - Ability to parse "Pin location: {lat}, {lng}" addresses
+
 # v1.0.0-alpha.16
 
 ## 🎉 New features

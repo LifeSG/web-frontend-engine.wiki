@@ -5,7 +5,7 @@
 
 ## 🐞 Bug fixes
 - Location field
- - Ability to parse "Pin location: {lat}, {lng}" addresses
+  - Ability to parse "Pin location: {lat}, {lng}" addresses
 
 # v1.0.0-alpha.16
 

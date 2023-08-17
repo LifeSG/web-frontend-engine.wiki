@@ -5,6 +5,7 @@
 
 ## 🐞 Bug fixes
 - Location field is now able to parse "Pin location: {lat}, {lng}" addresses
+- Remove prefilled values of hidden fields from form state
 
 # v1.0.0-alpha.16
 

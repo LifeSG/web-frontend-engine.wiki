@@ -6,6 +6,7 @@
 ## 🐞 Bug fixes
 - Location field is now able to parse "Pin location: {lat}, {lng}" addresses
 - Remove prefilled values of hidden fields from form state
+- Uinfin validation is now skipped if the value is empty
 
 # v1.0.0-alpha.16
 

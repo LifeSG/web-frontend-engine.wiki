@@ -1,7 +1,8 @@
-# v1.0.0-alpha.17 (Draft)
+# v1.0.0-alpha.17
 
 ## 🎉 New features
 - `restoreMode` to control how conditionally rendered field gets populated when it is shown again
+- `date-range-field` uiType
 
 ## 🐞 Bug fixes
 - Location field is now able to parse "Pin location: {lat}, {lng}" addresses

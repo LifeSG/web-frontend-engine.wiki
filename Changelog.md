@@ -1,3 +1,9 @@
+# v1.0.0 (Draft)
+
+## 🐞 Bug fixes
+- Reinstated cross icon in image upload delete button
+- Switched to new URL scheme for OneMap map tiles
+
 # v1.0.0-alpha.17
 
 ## 🎉 New features

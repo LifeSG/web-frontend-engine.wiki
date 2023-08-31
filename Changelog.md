@@ -1,8 +1,12 @@
 # v1.0.0 (Draft)
 
+## 🎉 New features
+- `isDirty` flag to indicate if user has modified any fields
+
 ## 🐞 Bug fixes
-- Reinstated cross icon in image upload delete button
+- Reinstated icons in image upload delete button
 - Switched to new URL scheme for OneMap map tiles
+- Range select now clears inputs properly on partial selection
 
 # v1.0.0-alpha.17
 

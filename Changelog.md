@@ -7,6 +7,7 @@
 - Reinstated icons in image upload delete button
 - Switched to new URL scheme for OneMap map tiles
 - Range select now clears inputs properly on partial selection
+- Location field now supports validation config
 
 # v1.0.0-alpha.17
 

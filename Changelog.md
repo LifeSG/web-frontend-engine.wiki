@@ -4,7 +4,7 @@
 - `isDirty` flag to indicate if user has modified any fields
 
 ## 🐞 Bug fixes
-- Reinstated icons in image upload delete button
+- Reinstated icons in image upload buttons
 - Switched to new URL scheme for OneMap map tiles
 - Range select now clears inputs properly on partial selection
 - Location field now supports validation config

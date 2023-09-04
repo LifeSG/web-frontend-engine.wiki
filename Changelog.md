@@ -1,4 +1,4 @@
-# v1.0.0 (Draft)
+# v1.0.0
 
 ## 🎉 New features
 - `isDirty` flag to indicate if user has modified any fields

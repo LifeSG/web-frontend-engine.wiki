@@ -1,3 +1,20 @@
+# v1.0.1 (Draft)
+
+## 🎉 New features
+- Updated to use Design System v2.1.0-canary.5
+
+## 🐞 Bug fixes
+- Added `className` support for
+  - chips (textarea)
+  - contact
+  - image-upload
+  - location-field
+  - multi-select
+  - range-select
+  - select
+  - textarea (chips)
+  - unit-number-field
+
 # v1.0.0
 
 ## 🎉 New features

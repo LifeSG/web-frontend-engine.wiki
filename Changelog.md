@@ -2,6 +2,7 @@
 
 ## 🎉 New features
 - Updated to use Design System v2.1.0-canary.5
+- Location field is now serving static map and doing address search via a new OneMap domain
 
 ## 🐞 Bug fixes
 - Added `className` support for

@@ -1,4 +1,4 @@
-# v1.0.1 (Draft)
+# v1.0.1
 
 ## 🎉 New features
 - Updated to use Design System v2.1.0-canary.5

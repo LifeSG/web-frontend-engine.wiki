@@ -1,3 +1,9 @@
+# v1.1.0 (Draft)
+
+## 🎉 New features
+- New `review` component
+- New `stripUnknown` flag to exclude values of fields that are not declared in the schema when returned on submit, change and `getValues()`
+
 # v1.0.1
 
 ## 🎉 New features

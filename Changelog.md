@@ -1,4 +1,4 @@
-# v1.1.0 (Draft)
+# v1.1.0
 
 ## 🎉 New features
 - New `review` component

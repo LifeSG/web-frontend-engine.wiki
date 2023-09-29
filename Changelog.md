@@ -1,3 +1,13 @@
+# v1.1.1 (Draft)
+
+
+## 🐞 Bug fixes
+
+- Location field
+  - Allowed dropping of pins in the map
+  - Picks closest location on pin drop
+  - Does SVY21 coordinates conversion instead of using the ones on pin drop 
+
 # v1.1.0
 
 ## 🎉 New features

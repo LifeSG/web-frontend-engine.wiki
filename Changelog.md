@@ -1,12 +1,16 @@
 # v1.1.1 (Draft)
 
+## 🎉 New features
+
+- Ability to specify the value(s) to be returned in `getValues()` via the `payload` argument
 
 ## 🐞 Bug fixes
 
 - Location field
   - Allowed dropping of pins in the map
   - Picks closest location on pin drop
-  - Does SVY21 coordinates conversion instead of using the ones on pin drop 
+  - Does SVY21 coordinates conversion instead of using the ones on pin drop
+- Review field now triggers the `onChange` event on mount
 
 # v1.1.0
 

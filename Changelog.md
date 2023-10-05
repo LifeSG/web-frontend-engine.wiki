@@ -1,4 +1,4 @@
-# v1.1.1 (Draft)
+# v1.1.1
 
 ## 🎉 New features
 

@@ -4,6 +4,10 @@
 
 - New `clearBehavior` in `filter-item` and `filter-checkbox` schemas to control how the values change when filter clear button is clicked
 
+## 🐞 Bug fixes
+
+- Removing fields from schema at runtime no longer retain validation configs of those fields 
+
 # v1.1.1
 
 ## 🎉 New features

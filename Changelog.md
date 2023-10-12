@@ -1,3 +1,9 @@
+# v1.1.2 (Draft)
+
+## 🎉 New features
+
+- New `clearBehavior` in `filter-item` and `filter-checkbox` schemas to control how the values change when filter clear button is clicked
+
 # v1.1.1
 
 ## 🎉 New features

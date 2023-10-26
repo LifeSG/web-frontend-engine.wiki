@@ -1,3 +1,11 @@
+# v1.1.3 (Draft)
+
+## 🎉 New features
+- New `maxLines` key for `Text` elements to be collapsible with `View more` / `View less` button
+
+## 🐞 Bug fixes
+- Emptied fields no longer run non-required validation rules
+
 # v1.1.2
 
 ## 🎉 New features

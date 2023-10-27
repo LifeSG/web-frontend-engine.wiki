@@ -1,4 +1,4 @@
-# v1.1.3 (Draft)
+# v1.1.3
 
 ## 🎉 New features
 - New `maxLines` key for `Text` elements to be collapsible with `View more` / `View less` button

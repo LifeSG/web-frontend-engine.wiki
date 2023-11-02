@@ -1,3 +1,10 @@
+# v1.2.0 (Draft)
+
+## 🎉 New features
+- New `grid` uiType
+- New `columns` keys for all components to render in grid layout
+- New `layoutType` key for `section` to render grid layout
+
 # v1.1.3
 
 ## 🎉 New features

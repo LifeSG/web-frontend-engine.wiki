@@ -2,6 +2,7 @@
 
 ## 🎉 New features
 - New `grid` uiType
+- new `divider` uiType
 - New `columns` keys for all components to render in grid layout
 - New `layoutType` key for `section` to render grid layout
 

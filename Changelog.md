@@ -1,4 +1,4 @@
-# v1.2.0 (Draft)
+# v1.2.0
 
 ## 🎉 New features
 - New `grid` uiType

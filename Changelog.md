@@ -1,4 +1,4 @@
-# v1.2.1 (Draft)
+# v1.2.1
 
 ## 🎉 New features
 - New typings available

@@ -1,3 +1,22 @@
+# v1.2.1 (Draft)
+
+## 🎉 New features
+- New typings available
+  - `ECustomElementType`
+  - `ECustomFieldType`
+  - `EElementType`
+  - `EFieldType`
+- Location field
+  - `disabled` key
+  - `show-location-modal` event
+  - `hide-location-modal` event
+- Date range field
+  - `notPast` validation rule
+  - `notFuture` validation rule
+
+## 🐞 Bug fixes
+- Contact field no longer performs international number validation when the rule is not specified
+
 # v1.2.0
 
 ## 🎉 New features

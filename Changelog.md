@@ -5,7 +5,7 @@
 - section field 
   - New `contain` layoutType that comes with 1320px max-width for general layout purposes
   - New `default` layoutType to represent the standard layoutType that is applied by default
-  - `grid`layoutType now comes with 0.75rem horizontal padding
+  - `grid `layoutType now comes with 0.75rem horizontal padding
 
 # v1.2.1
 

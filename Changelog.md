@@ -1,4 +1,4 @@
-# v1.3.0 (Draft)
+# v1.3.0
 
 ## 🎉 New features
 - New button field

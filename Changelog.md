@@ -1,3 +1,11 @@
+# v1.4.0 (Draft)
+
+## 🎉 New features
+- Ability to add sub label and popover to fields
+
+## 🐞 Bug fixes
+- Resolved errors if convertLatLngToXYEndpoint is not defined in location field schema
+
 # v1.3.0
 
 ## 🎉 New features

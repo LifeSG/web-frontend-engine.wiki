@@ -5,6 +5,7 @@
 
 ## 🐞 Bug fixes
 - Resolved errors if convertLatLngToXYEndpoint is not defined in location field schema
+- Skips erroneous `includes` and `excludes` validation rules when field has no values
 
 # v1.3.0
 

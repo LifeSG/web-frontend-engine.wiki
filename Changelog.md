@@ -2,6 +2,7 @@
 
 ## 🎉 New features
 - Ability to add sub label and popover to fields
+- Support for html text in checkbox and radio button on default styleType
 
 ## 🐞 Bug fixes
 - Resolved errors if convertLatLngToXYEndpoint is not defined in location field schema

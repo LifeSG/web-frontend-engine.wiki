@@ -1,4 +1,4 @@
-# v1.3.1 (Draft)
+# v1.3.1
 
 ## 🎉 New features
 - Ability to add sub label and popover to fields

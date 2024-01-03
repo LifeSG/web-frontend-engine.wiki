@@ -2,7 +2,9 @@
 
 ## 🎉 New features
 - New nested-multi-select uiType
-- Support for `fixed-range` variant in date range picker
+- Date range field
+  - Support for `fixed-range` variant
+  - New `numberOfDays` validation rule
 
 # v1.3.1
 

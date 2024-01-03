@@ -1,3 +1,9 @@
+# v1.4.0 (upcoming)
+
+## 🎉 New features
+- New nested multi-select field
+- Support for `fixed-range` variant in date range picker
+
 # v1.3.1
 
 ## 🎉 New features

@@ -1,7 +1,7 @@
-# v1.4.0 (upcoming)
+# v1.4.0
 
 ## 🎉 New features
-- New nested multi-select field
+- New nested-multi-select uiType
 - Support for `fixed-range` variant in date range picker
 
 # v1.3.1

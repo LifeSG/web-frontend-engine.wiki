@@ -2,6 +2,7 @@
 
 ## 🎉 New features
 - New `tab` and `tab.item` uiType
+- New `slider` uiType
 
 ## 🐞 Bug fixes
 - Fixed missing styling in `Text` elements when nested

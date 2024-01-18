@@ -1,3 +1,13 @@
+# v1.5.0 (Draft)
+
+## 🎉 New features
+- New `tab` and `tab.item` uiType
+
+## 🐞 Bug fixes
+- Fixed missing styling in `Text` elements when nested
+- `nested-multi-select` field enforces schema to have either `value` or `subItems` but never both
+- Review element of accordion variant no longer warns about div being nested inside a p tag
+
 # v1.4.0
 
 ## 🎉 New features

@@ -1,8 +1,11 @@
 # v1.5.0 (Draft)
 
 ## 🎉 New features
-- New `tab` and `tab.item` uiType
-- New `slider` uiType
+- New uiType
+  - `histogram-slider`
+  - `slider`
+  - `tab` and `tab.item`
+
 
 ## 🐞 Bug fixes
 - Fixed missing styling in `Text` elements when nested

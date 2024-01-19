@@ -1,4 +1,4 @@
-# v1.5.0 (Draft)
+# v1.5.0
 
 ## 🎉 New features
 - New uiType

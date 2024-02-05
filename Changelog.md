@@ -1,3 +1,16 @@
+# v1.6.0 (Draft)
+
+## 🎉 New features
+- New uiType
+  - `file-upload`
+
+## 🐞 Bug fixes
+- Conditional validation 
+  - Resolved cyclic dependency error in fields that refer to each other
+  - Resolved crashes in referencing fields that have not be initialised yet
+- Validation rules can now being applied even if the condition is not specified as the first key
+- Values are now restored properly even when `restoreMode` is updated on-the-fly
+
 # v1.5.0
 
 ## 🎉 New features

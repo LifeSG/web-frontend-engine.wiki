@@ -3,6 +3,7 @@
 ## 🎉 New features
 - New uiType
   - `file-upload`
+- HTML text support for field labels
 
 ## 🐞 Bug fixes
 - Conditional validation 

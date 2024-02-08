@@ -3,7 +3,10 @@
 ## 🎉 New features
 - New uiType
   - `file-upload`
-- HTML text support for field labels
+- Labels
+  - HTML support for field labels
+  - HTML support to filter-checkbox option label
+  - `filter-item` and `filter-checkbox` labels now support rendering popover
 
 ## 🐞 Bug fixes
 - Conditional validation 

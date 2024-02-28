@@ -1,3 +1,16 @@
+# v1.7.0 (Draft)
+
+## 🎉 New features
+- New uiType
+  - `masked-field`
+- `location-field` 
+  - ability to customise search results title
+  - new text banner in the location picker map
+- Ability to hide "Edit" button review accordion variant
+
+## 🐞 Bug fixes
+- Fix to heic / heif image compression in `image-upload`
+
 # v1.6.0
 
 ## 🎉 New features

@@ -21,7 +21,7 @@
     - `before-hide-permission-modal` when location permission is going to get dismissed
     - `get-selectable-pins` when retrieving location pins
   - Listens to new events
-    - `confirm-location` to confirm location and dismiss location modal manually
+    - `confirm-location` to confirm location manually
     - `hide-permission-modal` to hide location permission modal manually
     - `dismiss-location-modal` to dismiss location modal manually
 

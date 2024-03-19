@@ -1,3 +1,31 @@
+# v1.8.0 (Draft)
+
+## 🎉 New features
+- FrontendEngine
+  - New `components` prop to define custom components
+  - New `wrapInForm` prop to optionally render the `<form>` element
+  - New `setWarnings()` to render warnings (aka soft validation errors)
+- Support for nested conditional validation
+- New `hidden-field`
+- `checkbox` and `radio` fields now support nested fields
+- `image-upload`
+  - Accepts html markup in label
+  - New `capture` key to allow user to use his/her media device to capture photo 
+- `location-field`
+  - `disableSearch` to restrict location search input
+  - `locationSelectionMode` to restrict picking location
+  - `maxZoom` to restrict zoom in location picker
+  - `hasExplicitEdit` renders an edit button
+  - Dispatches new events
+    - `click-confirm-location` when click on confirm button in location modal
+    - `before-hide-permission-modal` when location permission is going to get dismissed
+    - `get-selectable-pins` when retrieving location pins
+  - Listens to new events
+    - `confirm-location` when confirm 
+    - `hide-permission-modal` to hide location permission modal manually
+    - `dismiss-location-modal` to dismiss location modal manually
+
+
 # v1.7.0
 
 ## 🎉 New features

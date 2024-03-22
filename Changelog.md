@@ -1,4 +1,4 @@
-# v1.8.0 (Draft)
+# v1.8.0
 
 ## 🎉 New features
 - FrontendEngine

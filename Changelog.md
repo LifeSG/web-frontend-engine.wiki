@@ -1,3 +1,8 @@
+# v1.8.1
+
+## 🐞 Bug fixes
+- Prevent unnecessary unregistering of inactive `tab` children
+
 # v1.8.0
 
 ## 🎉 New features

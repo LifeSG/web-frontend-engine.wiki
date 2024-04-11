@@ -2,7 +2,7 @@
 
 ## 🎉 New features
 - New `ordered-list` and `unordered-list`
-- New custom validation event in image-upload
+- New custom validation event in `image-upload`
 - New `hideInputKeyboard` in `date-field` and `date-range-field`
 - `hidden-field` is now able to support `number` and `boolean` validation / conditional rendering
 

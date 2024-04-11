@@ -1,4 +1,4 @@
-# v1.9.0 (Draft)
+# v1.9.0
 
 ## 🎉 New features
 - New `ordered-list` and `unordered-list`

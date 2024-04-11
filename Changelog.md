@@ -1,3 +1,15 @@
+# v1.9.0 (Draft)
+
+## 🎉 New features
+- New `ordered-list` and `unordered-list`
+- New custom validation event in image-upload
+- New `hideInputKeyboard` in `date-field` and `date-range-field`
+- `hidden-field` is now able to support `number` and `boolean` validation / conditional rendering
+
+## 🐞 Bug fixes
+- Fix to max files error message in `image-upload`
+- Excludes invalid HTML props in `hidden-field`
+
 # v1.8.1
 
 ## 🐞 Bug fixes

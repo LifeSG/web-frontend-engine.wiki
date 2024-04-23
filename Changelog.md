@@ -1,3 +1,14 @@
+# v1.9.1 (Draft)
+
+## 🎉 New features
+- New `shown` conditional rendering rule
+- New context argument in custom validation validate function
+- New `before-get-current-location` and `refresh-location` events in `location-field`
+
+## 🐞 Bug fixes
+- `addCustomValidation()` now applies custom validation only to the Frontend Engine instance calling it
+- `image-upload` no longer causes infinite compression loop for certain images
+
 # v1.9.0
 
 ## 🎉 New features

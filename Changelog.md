@@ -1,4 +1,4 @@
-# v1.9.1 (Draft)
+# v1.9.1
 
 ## 🎉 New features
 - New `shown` conditional rendering rule

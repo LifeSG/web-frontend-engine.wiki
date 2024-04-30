@@ -1,3 +1,17 @@
+# v1.10.0 (Draft)
+
+## 🎉 New features
+- New `validate()` method to trigger validation
+- `image-upload` now allows uploading multiple images through the file dialog window
+- New `compressImage` option for `file-upload` to compress images
+- Updates to `review` component
+  - `topSection` and `bottomSection` in accordion variant
+  - Ability to mask value in box variant
+  - Ability to call API to unmask value
+
+## 🐞 Bug fixes
+- Mask / unmask button in review no longer trigger form submission
+
 # v1.9.1
 
 ## 🎉 New features

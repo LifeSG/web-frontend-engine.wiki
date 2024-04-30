@@ -2,15 +2,18 @@
 
 ## 🎉 New features
 - New `validate()` method to trigger validation
+- New `onValueChange` prop that is fired only when any field value changes
 - `image-upload` now allows uploading multiple images through the file dialog window
 - New `compressImage` option for `file-upload` to compress images
 - Updates to `review` component
   - `topSection` and `bottomSection` in accordion variant
   - Ability to mask value in box variant
   - Ability to call API to unmask value
+- Apply `className` to elements within checkbox and radio
 
 ## 🐞 Bug fixes
 - Mask / unmask button in review no longer trigger form submission
+- Custom validation typings are now getting passed into children of non-field elements
 
 # v1.9.1
 

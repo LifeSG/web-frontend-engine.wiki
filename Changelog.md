@@ -1,4 +1,4 @@
-# v1.10.0 (Draft)
+# v1.10.0
 
 ## 🎉 New features
 - New `validate()` method to trigger validation

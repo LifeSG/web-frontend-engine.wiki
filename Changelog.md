@@ -1,3 +1,14 @@
+# v1.10.1 (Draft)
+
+## 🎉 New features
+- `location-field`
+  - removed `before-get-current-location` and `refresh-current-location` events` 
+  - added `click-refresh-current-location` and `trigger-get-current-location`
+- Amended file exceeded error title in `image-upload` review modal
+
+## 🐞 Bug fixes
+- `file-upload` now preserves and returns `uploadResponse` that is populated from default values
+
 # v1.10.0
 
 ## 🎉 New features

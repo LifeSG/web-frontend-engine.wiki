@@ -1,4 +1,4 @@
-# v1.10.1 (Draft)
+# v1.10.1
 
 ## 🎉 New features
 - `location-field`

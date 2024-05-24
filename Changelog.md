@@ -1,3 +1,16 @@
+# v1.10.2 (Draft)
+
+## 🎉 New features
+- New `addressFieldPlaceholder` for `location-field` to set placeholder for location search field in location modal 
+- `image-upload`
+  - New `dismiss-review-modal` event
+  - New `uploaded` event
+  - `update-file-validation` event is now renamed as `update-image-status`
+  - New muted error style for individual image
+
+## 🐞 Bug fixes
+- Edit button in `location-field` no longer cause a form submission
+
 # v1.10.1
 
 ## 🎉 New features

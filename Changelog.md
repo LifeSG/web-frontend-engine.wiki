@@ -1,4 +1,4 @@
-# v1.10.2 (Draft)
+# v1.10.2
 
 ## 🎉 New features
 - New `addressFieldPlaceholder` for `location-field` to set placeholder for location search field in location modal 

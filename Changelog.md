@@ -1,3 +1,13 @@
+# v1.10.3 (Draft)
+
+## 🎉 New features
+- HTML contents is now based on Design System's [Markup](https://designsystem.life.gov.sg/react/index.html?path=/docs/general-markup--docs) component, this comes with prescribed styles for certain elements like links and lists
+
+## 🐞 Bug fixes
+- `image-upload`
+  - Retain custom muted error after going through image review
+  - Preserve and submit `uploadResponse` populated from `defaultValues` 
+
 # v1.10.2
 
 ## 🎉 New features

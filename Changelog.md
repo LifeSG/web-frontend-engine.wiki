@@ -1,4 +1,4 @@
-# v1.11.0 (Draft)
+# v1.11.0
 
 ## 🎉 New features
 - New `accordion` element

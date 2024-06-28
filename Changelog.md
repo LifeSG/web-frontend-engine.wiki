@@ -1,3 +1,17 @@
+# v1.11.0 (Draft)
+
+## 🎉 New features
+- New `accordion` element
+- Removal of nesting of fields for the error object in `setErrors()`, please target the field directly
+
+## 🐞 Bug fixes
+- `setErrors()` now supports targeting nested radio button option fields
+- `then` and `otherwise` conditional validation typings now inherits custom validation typings
+- Ensure non-conditional validation rules can still work together with conditional validation rules
+- `location-field`
+  - Fixed empty form values being passed to event listeners on dismissing location modal
+- `image-upload` no longer re-parses default values when non default values are removed
+
 # v1.10.3
 
 ## 🎉 New features

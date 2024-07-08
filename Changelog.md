@@ -1,3 +1,12 @@
+# v1.12.0 (Draft)
+
+## 🎉 New features
+- New `e-signature-field`
+
+## 🐞 Bug fixes
+- Fixed issue where custom component schema type is not inherited when nested in other schemas
+- Fixed issue where location-field's `recenterAndTriggerEvent` in being triggered incorrectly
+
 # v1.11.0
 
 ## 🎉 New features

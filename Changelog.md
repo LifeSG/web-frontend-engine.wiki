@@ -1,4 +1,4 @@
-# v1.12.0 (Draft)
+# v1.12.0
 
 ## 🎉 New features
 - New `e-signature-field`

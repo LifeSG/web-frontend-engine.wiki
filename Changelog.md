@@ -1,3 +1,15 @@
+# v1.12.1
+
+## 🎉 New features
+- new `searchBarIcon` for `location-field` to set icon in location search input
+
+## 🐞 Bug fixes
+- `e-signature-field` now dismisses loading indicator on upload error
+- `location-field`
+  - Ensure `get-selectable-pins` is triggered beyond the first rendering of the location modal
+  - Ensure `formValues` is not undefined in event
+- Ensure `setWarnings` / `setErrors` can work in event listeners
+
 # v1.12.0
 
 ## 🎉 New features

@@ -1,3 +1,14 @@
+# v1.13.0
+
+## 🎉 New features
+- Updates to look & feel of checkbox / radio buttons with nested fields
+  - Note: This update removes the default padding for the nested fields, please apply the necessary padding from the schema / styling
+
+## 🐞 Bug fixes
+- `image-upload`
+  - Fixed issue where `capture` is not being applied to the image review modal
+  - `removePendingImages: true` now keeps all uploaded images and custom error muted images 
+
 # v1.12.1
 
 ## 🎉 New features

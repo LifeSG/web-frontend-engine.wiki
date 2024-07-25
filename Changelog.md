@@ -3,6 +3,7 @@
 ## 🎉 New features
 - Updates to look & feel of checkbox / radio buttons with nested fields
   - Note: This update removes the default padding for the nested fields, please apply the necessary padding from the schema / styling
+- Added `img` support in parsing of html contents for text component
 
 ## 🐞 Bug fixes
 - `image-upload`

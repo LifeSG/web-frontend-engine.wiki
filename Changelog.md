@@ -5,7 +5,7 @@
 - Addition of retry button to `e-signature-field`
 - New `addOn` option to add icon before / after input field for `email-field`, `numeric-field` and `text-field`
 - New `zIndex` option in label object to control z-sorting of label hint
-- New uiType argument in `addFieldEventListener`, `removeFieldEventListener` and dispatchFieldEvent`
+- New uiType argument in `addFieldEventListener`, `removeFieldEventListener` and `dispatchFieldEvent`
   - This enables typings and code hinting in the above-mentioned functions
   - Current arguments without uiType is still supported
 - Standardised default error messages to end with a period (.) and ability to override them through new validation configs

@@ -1,7 +1,7 @@
 # v1.14.0
 
 ## 🎉 New features
-- New `timeline` UI type
+- New `timeline` component
 - Addition of retry button to `e-signature-field`
 - New `addOn` option to add icon before / after input field for `email-field`, `numeric-field` and `text-field`
 - New `zIndex` option in label object to control z-sorting of label hint

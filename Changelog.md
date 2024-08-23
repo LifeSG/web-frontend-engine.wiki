@@ -1,3 +1,8 @@
+# v1.15.0
+
+## 🎉 New features
+- New `select-histogram` uiType
+
 # v1.14.0
 
 ## 🎉 New features

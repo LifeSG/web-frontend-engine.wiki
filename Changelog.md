@@ -14,6 +14,7 @@
   - This enables typings and code hinting in the above-mentioned functions
   - Current arguments without uiType is still supported
 - Standardised default error messages to end with a period (.) and ability to override them through new validation configs
+- Modals of date and select fields are now rendered independent of their parents, use the new `zIndex` or `dropdownZIndex` to override the modal's z sorting accordingly
 
 # v1.13.0
 

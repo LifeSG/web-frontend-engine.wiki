@@ -4,6 +4,7 @@
 - New `popover` uiType
 - New `toggleFilterButtonStyle` for `filter` to customise button style
 - New `useToggleContentWidth` for `filter-checkbox` to fit checkbox toggle to its contents on mobile
+- Support schema as children in `alert` element
 - **Breaking change** `text` ui types with `parapgraph: true` now comes with a bottom margin ([ref](https://designsystem.life.gov.sg/web-frontend-engine/index.html?path=/story/element-text--paragraph-text))
 
 ## 🐞 Bug fixes

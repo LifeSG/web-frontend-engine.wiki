@@ -1,3 +1,17 @@
+# v1.16.0
+
+## 🎉 New features
+- New `popover` uiType
+- New `toggleFilterButtonStyle` for `filter` to customise button style
+- New `useToggleContentWidth` for `filter-checkbox` to fit checkbox toggle to its contents on mobile
+- **Breaking change** `text` ui types with `parapgraph: true` now comes with a bottom margin ([ref](https://designsystem.life.gov.sg/web-frontend-engine/index.html?path=/story/element-text--paragraph-text))
+
+## 🐞 Bug fixes
+- Fixed crashing while checking for file type in `file-upload` and `image-upload`
+- `image-upload`
+  - Fixed image prompts padding
+  - Fixed issue where user cannot upload the same image twice in a row
+
 # v1.15.0
 
 ## 🎉 New features

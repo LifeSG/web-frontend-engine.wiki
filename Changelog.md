@@ -1,3 +1,12 @@
+# v1.17.0
+
+## 🎉 New features
+- New `array-field` component
+
+## 🐞 Bug fixes
+- Fixed `image-upload` field to restrict jpeg in the correct mime type
+- Fixed `numeric-field` to submit values as numbers
+
 # v1.16.0
 
 ## 🎉 New features

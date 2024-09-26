@@ -1,3 +1,13 @@
+# v1.18.0
+
+## 🎉 New features
+- New `error-field` component
+- New `imageReviewModalStyles` for `image-upload` to style image review modal
+- New `background` option for review box variant
+- Support disabling of default content padding in accordion
+- Support schema label in `checkbox` and `radio`
+- Deprecated `IWrapperSchema` and replaced with `TWrapperSchema`
+
 # v1.17.0
 
 ## 🎉 New features

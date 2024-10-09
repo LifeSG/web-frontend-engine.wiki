@@ -1,3 +1,11 @@
+# v1.18.1
+## 🎉 New features
+- New `subLabel` property for `radio` field of `toggle` style type
+
+## 🐞 Bug fixes
+- More accurate middle truncation of file name in `image-upload`
+- Fixed auto focus bug on iOS where `text-field` is auto focused on value change
+
 # v1.18.0
 
 ## 🎉 New features

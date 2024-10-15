@@ -1,7 +1,7 @@
 # v1.18.2
 
 ## 🎉 New features
-- `customOffset, `position`, `underlineHoverStyle` and `underlineStyle` options for `popover`
+- `customOffset`, `position`, `underlineHoverStyle` and `underlineStyle` options for `popover`
 - New `stretch` option for `review` box variant
 
 ## 🐞 Bug fixes

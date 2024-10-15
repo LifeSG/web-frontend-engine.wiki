@@ -1,3 +1,12 @@
+# v1.18.2
+
+## 🎉 New features
+- `customOffset, `position`, `underlineHoverStyle` and `underlineStyle` options for `popover`
+- New `stretch` option for `review` box variant
+
+## 🐞 Bug fixes
+- Grammar fix to upload error message
+
 # v1.18.1
 ## 🎉 New features
 - New `subLabel` property for `radio` field of `toggle` style type

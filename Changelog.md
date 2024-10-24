@@ -5,7 +5,9 @@
 - Expose aria labels for slider inputs
 
 ## 🐞 Bug fixes
-- Fix image upload error messages to prevent word wrap from breaking up words
+- `image-upload`
+  - Prevent breaking of words due to word wrap in error messages
+  - Increased top padding for confirmation modals
 - Fix to `onValueChange` prop to call when value or form validity has changed
 - Ensure clearing of boolean values when `restoreMode=none`
 

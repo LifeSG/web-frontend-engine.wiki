@@ -1,3 +1,14 @@
+# v1.18.3
+
+## 🎉 New features
+- Support schema in `review` item value
+- Expose aria labels for slider inputs
+
+## 🐞 Bug fixes
+- Fix image upload error messages to prevent word wrap from breaking up words
+- Fix to `onValueChange` prop to call when value or form validity has changed
+- Ensure clearing of boolean values when `restoreMode=none`
+
 # v1.18.2
 
 ## 🎉 New features

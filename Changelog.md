@@ -1,3 +1,11 @@
+# v1.18.4
+
+## 🎉 New features
+- Extraction of date/time and GPS EXIF data from images added in `image-upload`
+
+## 🐞 Bug fixes
+- Fixed prefilling for fields dependent on shown rule not working in some cases
+
 # v1.18.3
 
 ## 🎉 New features

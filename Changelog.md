@@ -1,3 +1,14 @@
+# v1.18.5
+
+## 🎉 New features
+- Standardised the icons used in `image-upload` and `location-field`
+- New `withinDays` validation in `date-field`
+- New `withinDays` conditional rendering
+
+## 🐞 Bug fixes
+- Ensure location modal is populated if `location-field` is populated
+- Fixed wrong validity in `array-field` when a section is added / removed
+
 # v1.18.4
 
 ## 🎉 New features

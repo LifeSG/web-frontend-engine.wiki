@@ -8,6 +8,7 @@
 ## 🐞 Bug fixes
 - Ensure location modal is populated if `location-field` is populated
 - Fixed wrong validity in `array-field` when a section is added / removed
+- Fixed custom validation error for object-based fields like `date-range-field`
 
 # v1.18.4
 

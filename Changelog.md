@@ -1,3 +1,13 @@
+# v1.18.6
+
+## 🎉 New features
+- New `beyondDays` validation in `date-field`
+- New `beyondDays` conditional rendering
+
+## 🐞 Bug fixes
+- Fixed error with assigning custom validation to object-based fields like `date-range-field`
+- `file-upload` no longer reject jpg files despite declaring it as an accepted file type
+
 # v1.18.5
 
 ## 🎉 New features

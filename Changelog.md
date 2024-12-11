@@ -1,3 +1,16 @@
+# v1.18.7
+
+## 🎉 New features
+- `file-upload`
+  - New request headers option in uploadOnAddingFile
+  - New upload-error event on upload error
+  - HTML support in field error message
+  - Ability to set individual file errors with setErrors
+
+## 🐞 Bug fixes
+- Fixed excessive compression of image in certain cases after user draw on the image uploaded
+- Fixed `file-upload` and `image-upload` file type validation of zip-like files (.xlsx, .ppt, etc.)
+
 # v1.18.6
 
 ## 🎉 New features

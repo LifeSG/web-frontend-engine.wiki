@@ -10,6 +10,7 @@
 ## 🐞 Bug fixes
 - Fixed excessive compression of image in certain cases after user draw on the image uploaded
 - Fixed `file-upload` and `image-upload` file type validation of zip-like files (.xlsx, .ppt, etc.)
+- `array-field` now inherits `defaultValues`, `restoreMode`, `revalidationMode`, `validationMode` and `stripUnknown`
 
 # v1.18.6
 

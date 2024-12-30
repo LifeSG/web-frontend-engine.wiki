@@ -1,3 +1,15 @@
+# v1.18.8
+
+## 🎉 New features
+- Add support for async validation
+- Add `inclusive` flag for `withinDays` validation and conditional rendering rule
+
+## 🐞 Bug fixes
+- Fix `textarea` error message and counter not being on the same line
+- Fix validation and conditional rendering failing for the last date in `withinDays`
+- Exclude past/future dates for `beyondDays`
+- Fix upload error in Safari browser for `image-upload` and `file-upload`
+
 # v1.18.7
 
 ## 🎉 New features

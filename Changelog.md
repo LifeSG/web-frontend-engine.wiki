@@ -1,3 +1,12 @@
+# v1.19.0
+
+## 🎉 New features
+- `iframe` component
+- Add support for `accordion` title to accept Frontend Engine schema
+- Exclusion the 3 prefix in `contact-field` Singapore house number validation
+- Update of `image-upload` description grey colour to neutral 3
+
+
 # v1.18.8
 
 ## 🎉 New features

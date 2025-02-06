@@ -4,6 +4,7 @@
 - Ability to set `hidden-field` value from schema to make the field uneditable
 - New `notMatches` rule to validate if value does not match a given regex
 - New `notEqualsField` rule to validate if value does not equal another field
+- New `subLabel` for `checkbox` options of toggle styleType
 
 # v1.19.0
 

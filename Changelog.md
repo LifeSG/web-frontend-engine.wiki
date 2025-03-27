@@ -1,3 +1,12 @@
+# v1.19.2
+
+## 🎉 New features
+- New `clearErrors()` method to clear the errors in some or all fields
+- Ability to assign error message to individual fields on an `array-field`
+
+## 🐞 Bug fixes
+- Prevent incorrect firing of error message when clicking a textarea pill
+
 # v1.19.1
 
 ## 🎉 New features

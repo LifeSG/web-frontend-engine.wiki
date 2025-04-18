@@ -40,8 +40,9 @@ In general, v2 is backward compatible with v1, however certain features are mark
 
 ### V2 usage
 
+V1 columns still work out of the box, but are deprecated
+
 ```json
-// v1 columns still work out of the box, but is deprecated
 {
 	"myField": {
 		"uiType": "text-field",
@@ -49,8 +50,10 @@ In general, v2 is backward compatible with v1, however certain features are mark
 		"columns": { "desktop": 6, "mobile": 4 }
 	}
 }
+```
 
-// v2 format
+V2 format
+```json
 {
 	"myField": {
 		"uiType": "text-field",

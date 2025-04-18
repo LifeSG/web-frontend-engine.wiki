@@ -76,7 +76,7 @@ In general, you can map the columns based on this:
 
 > For more information, refer to the exact breakpoint values at: [Design system v3 breakpoint documentation](https://designsystem.life.gov.sg/react/index.html?path=/docs/foundations-breakpoint-default--docs)
 
-## text
+## Text
 
 All existing text elements still works but are deprecated, you are encouraged to switch to the new version.
 
@@ -105,10 +105,11 @@ All existing text elements still works but are deprecated, you are encouraged to
 
 Typings marked as deprecated in v1 are now removed:
 
-| v1 types                  | V2 types                  |
-| ------------------------- | ------------------------- |
-| `IReviewSchema`           | `TReviewSchema`           |
-| `IWrapperSchema`          | `TWrapperSchema`          |
-| `ICheckboxGroupSchema`    | `TCheckboxGroupSchema`    |
-| `IHiddenFieldSchema`      | `THiddenFieldSchema`      |
-| `IRadioButtonGroupSchema` | `TRadioButtonGroupSchema` |
+| v1 types                | V2 types                |
+| ----------------------- | ----------------------- |
+| IReviewSchema           | TReviewSchema           |
+| IWrapperSchema          | TWrapperSchema          |
+| ICheckboxGroupSchema    | TCheckboxGroupSchema    |
+| IHiddenFieldSchema      | THiddenFieldSchema      |
+| IRadioButtonGroupSchema | TRadioButtonGroupSchema |
+

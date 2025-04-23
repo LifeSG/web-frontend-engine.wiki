@@ -53,15 +53,59 @@ V1 columns still work out of the box, but are deprecated
 ```
 
 V2 format
+
 ```json
 {
 	"myField": {
 		"uiType": "text-field",
 		"label": "My field",
-		"customOptions": {
-			"colType": "v3"
-		},
 		"columns": { "xl": 6, "sm": 4 }
+	}
+}
+```
+
+V3 grid system is applied automatically by using the v3 properties like `xl`, `sm`. However the parent container needs to be specified accordingly:
+
+```json
+{
+	"myGridSection": {
+		"uiType": "section",
+		"layoutType": "grid",
+		"customOptions": { "gridType": "v3" },
+		"children": {
+			"myField": {
+				"uiType": "text-field",
+				"label": "My field",
+				"columns": { "xl": 6, "sm": 4 }
+			}
+		}
+	},
+	"myContainedSection": {
+		"uiType": "section",
+		"layoutType": "contain",
+		"customOptions": { "contentType": "v3" },
+		"children": {
+			"myField": {
+				"uiType": "text-field",
+				"label": "My field"
+			}
+		}
+	}
+}
+```
+
+```json
+{
+	"myGrid": {
+		"uiType": "grid",
+		"customOptions": { "gridType": "v3" },
+		"children": {
+			"myField": {
+				"uiType": "text-field",
+				"label": "My field",
+				"columns": { "xl": 6, "sm": 4 }
+			}
+		}
 	}
 }
 ```
@@ -112,4 +156,3 @@ Typings marked as deprecated in v1 are now removed:
 | ICheckboxGroupSchema    | TCheckboxGroupSchema    |
 | IHiddenFieldSchema      | THiddenFieldSchema      |
 | IRadioButtonGroupSchema | TRadioButtonGroupSchema |
-

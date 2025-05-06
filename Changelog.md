@@ -1,3 +1,8 @@
+# v1.19.3
+
+## 🎉 New features
+- New `bufferRadius` in `location-field` to limit distance in reverse geocoding
+
 # v1.19.2
 
 ## 🎉 New features

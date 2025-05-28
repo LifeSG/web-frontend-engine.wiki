@@ -2,6 +2,7 @@
 
 ## 🎉 New features
 - New `uen` validation
+- New `bufferRadius` in `location-field` to limit distance in reverse geocoding
 
 ## 🐞 Bug fixes
 - Fix validation failure when rule is not available on Yup schema

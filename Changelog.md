@@ -1,3 +1,12 @@
+# v1.19.4
+
+## 🎉 New features
+- New `uen` validation
+
+## 🐞 Bug fixes
+- Fix validation failure when rule is not available on Yup schema
+
+
 # v1.19.3
 
 ## 🎉 New features

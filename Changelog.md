@@ -1,3 +1,9 @@
+# v1.19.5
+
+## 🎉 New features
+- Support schema and custom z-sorting in label hint of `filter-item` and `filter-checkbox`
+- Accept `sessionId` in ImageUpload to accept sessionId in prop
+
 # v1.19.4
 
 ## 🎉 New features
@@ -5,7 +11,6 @@
 
 ## 🐞 Bug fixes
 - Fix validation failure when rule is not available on Yup schema
-
 
 # v1.19.3
 

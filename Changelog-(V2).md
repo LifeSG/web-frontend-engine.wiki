@@ -1,3 +1,9 @@
+# v2.0.0-alpha.4
+
+## 🎉 New features
+- Support schema and custom z-sorting in label hint of `filter-item` and `filter-checkbox`
+- Accept `sessionId` in ImageUpload to accept sessionId in prop
+
 # v2.0.0-alpha.3
 
 ## 🎉 New features

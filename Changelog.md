@@ -2,7 +2,7 @@
 
 ## 🎉 New features
 - Support schema and custom z-sorting in label hint of `filter-item` and `filter-checkbox`
-- Accept `sessionId` in `image-upload` request payload
+- Accept `sessionId` in `image-upload` and `file-upload` request payload
 
 # v1.19.4
 

@@ -1,3 +1,9 @@
+# v1.19.6
+
+## 🐞 Bug fixes
+- image-upload / file-upload now strip invalid characters in uploaded file name
+- Removed unsafe-eval usage in image-upload
+
 # v1.19.5
 
 ## 🎉 New features

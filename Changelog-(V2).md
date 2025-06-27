@@ -1,3 +1,10 @@
+# v2.0.0-alpha.5
+
+## 🐞 Bug fixes
+- `image-upload` / `file-upload` now strip invalid characters in uploaded file name
+- `section` and `grid` on v2 now follows v3 horizontal spacing
+- Removed `unsafe-eval` usage in `image-upload`
+
 # v2.0.0-alpha.4
 
 ## 🎉 New features

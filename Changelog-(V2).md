@@ -1,5 +1,8 @@
 # v2.0.0-alpha.6
 
+## 🎉 New features
+- reset button now resets objects to empty objects if `ignoreDefaultValues=true`
+
 ## 🐞 Bug fixes
 - `contact-field`'s defaultValue now accepts phone numbers without spacing
 

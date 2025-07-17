@@ -1,3 +1,8 @@
+# v1.19.7
+
+## 🐞 Bug fixes
+- `contact-field`'s defaultValue now accepts phone numbers without spacing
+
 # v1.19.6
 
 ## 🎉 New features

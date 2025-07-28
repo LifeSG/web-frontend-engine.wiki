@@ -1,3 +1,11 @@
+# v2.0.0-alpha.7
+
+## 🐞 Bug fixes
+- Updated to Axios 1.11.0 to resolve vulnerabilities
+- `image-upload`
+  - Fixed intermittent upload failures on Android devices
+  - Fixed incorrect cropping for smaller images
+
 # v2.0.0-alpha.6
 
 ## 🎉 New features

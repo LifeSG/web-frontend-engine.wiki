@@ -1,7 +1,7 @@
 # v1.19.8
 
 ## 🐞 Bug fixes
-- Updated to Axios 1.11.0 to resolve vulnerabilities
+- Updated to Axios 1.10.0 to resolve vulnerabilities
 - `image-upload`
   - Fixed intermittent upload failures on Android devices
   - Fixed incorrect cropping for smaller images

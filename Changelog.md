@@ -1,3 +1,8 @@
+# v1.19.9
+
+## 🎉 New features
+- Add optional duration to `location-field` mapPanZoom props
+
 # v1.19.8
 
 ## 🐞 Bug fixes

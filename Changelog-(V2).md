@@ -1,3 +1,8 @@
+# v2.0.0-alpha.8
+
+## 🎉 New features
+- Add optional duration to `location-field` mapPanZoom props
+
 # v2.0.0-alpha.7
 
 ## 🐞 Bug fixes

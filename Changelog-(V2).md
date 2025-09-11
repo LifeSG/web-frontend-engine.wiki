@@ -1,3 +1,11 @@
+# v2.0.0-alpha.9
+
+## 🎉 New features
+- Upgraded to use styled-components v6
+
+## 🐞 Bug fixes
+- Fixed an issue on iOS26 where opening the keyboard caused the location modal to resize incorrectly
+
 # v2.0.0-alpha.8
 
 ## 🎉 New features

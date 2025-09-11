@@ -1,3 +1,8 @@
+# v1.19.10
+
+## 🐞 Bug fixes
+- Fixed an issue on iOS26 where opening the keyboard caused the location modal to resize incorrectly
+
 # v1.19.9
 
 ## 🎉 New features

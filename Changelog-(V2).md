@@ -1,3 +1,8 @@
+# v2.0.0-alpha.10
+
+## 🐞 Bug fixes
+- Fixed crashes due to empty options in multi-select and nested-multi-select fields
+
 # v2.0.0-alpha.9
 
 ## 🎉 New features

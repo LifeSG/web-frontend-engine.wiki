@@ -1,3 +1,8 @@
+# v1.19.11
+
+## 🐞 Bug fixes
+- Fixed crashes due to empty options in multi-select and nested-multi-select fields
+
 # v1.19.10
 
 ## 🐞 Bug fixes

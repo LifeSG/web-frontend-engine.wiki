@@ -1,3 +1,8 @@
+# v2.0.0-alpha.11
+
+## 🐞 Bug fixes
+- Fixed horizontal alignment of header and content in `review` component 
+
 # v2.0.0-alpha.10
 
 ## 🐞 Bug fixes

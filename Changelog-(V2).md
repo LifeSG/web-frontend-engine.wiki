@@ -2,6 +2,7 @@
 
 ## 🐞 Bug fixes
 - Fixed horizontal alignment of header and content in `review` component 
+- Update `@floating-ui/react` peer dependency range to allow `>=0.26` minor versions and remove `@floating-ui/dom`
 
 # v2.0.0-alpha.10
 

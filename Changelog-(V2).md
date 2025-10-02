@@ -1,7 +1,14 @@
-# v2.0.0-alpha.11
+# v2.0.0-alpha.12
+
+## 🎉 New features
+- New `loading` and `loaded` events for `iframe`
 
 ## 🐞 Bug fixes
 - Fixed horizontal alignment of header and content in `review` component 
+
+# v2.0.0-alpha.11
+
+## 🐞 Bug fixes
 - Update `@floating-ui/react` peer dependency range to allow `>=0.26` minor versions and remove `@floating-ui/dom`
 
 # v2.0.0-alpha.10

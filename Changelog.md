@@ -1,3 +1,8 @@
+# v1.19.12
+
+## 🎉 New features
+- New `loading` and `loaded` events for `iframe`
+
 # v1.19.11
 
 ## 🐞 Bug fixes

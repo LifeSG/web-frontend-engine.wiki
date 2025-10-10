@@ -1,3 +1,8 @@
+# v1.19.13
+
+## 🐞 Bug fixes
+- Prevent `location-field` from extending beyond its parent's width
+
 # v1.19.12
 
 ## 🎉 New features

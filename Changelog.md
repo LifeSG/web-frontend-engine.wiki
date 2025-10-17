@@ -1,3 +1,13 @@
+# v1.19.14
+
+## 🎉 New features
+- Nested option in `filter-checkbox`
+- Serve `button` as link via new `href` and `target` properties
+
+## 🐞 Bug fixes
+- Refined `TFrontendEngineValues` typing to not unionise all `T` value typings
+- Fixed `unsafe-eval` Content Security Policy error due to HEIC image processing
+
 # v1.19.13
 
 ## 🐞 Bug fixes

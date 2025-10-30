@@ -1,3 +1,8 @@
+# v1.19.15
+
+## 🎉 New features
+- Add React 19 support
+
 # v1.19.14
 
 ## 🎉 New features

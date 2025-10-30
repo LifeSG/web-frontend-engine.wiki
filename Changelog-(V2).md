@@ -1,3 +1,14 @@
+# v2.0.0-alpha.15
+
+## 🎉 New features
+- Add React 19 support
+- `file-upload`
+  - Gracefully handle if uploaded file's `fileUrl` is not available
+  - New `hideThumbnail` option to hide thumbnail preview images for image files
+
+## 🐞 Bug fixes
+- Update `accordion` to align default horizontal spacing of content with title
+
 # v2.0.0-alpha.14
 
 ## 🎉 New features

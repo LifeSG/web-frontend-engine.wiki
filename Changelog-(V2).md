@@ -1,3 +1,17 @@
+# v2.0.0-alpha.16
+
+## 🎉 New features
+- Support default value from multipart e-signature-field
+- Support custom headers and session id in e-signature-field upload
+
+## 🐞 Bug fixes
+- Ensure submit button disabled state is applied on schema change
+- Gracefully handle non-numeric file size when using `file-upload`'s uploadResponse
+- Fixed occasional invalid location data in `location-field` during rapid mobile selection
+- `image-upload`
+  - Show image review modal only when all the images have been uploaded
+  - "Add photos" button no longer trigger a form submission
+
 # v2.0.0-alpha.15
 
 ## 🎉 New features

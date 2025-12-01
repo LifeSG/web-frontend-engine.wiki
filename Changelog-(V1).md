@@ -1,9 +1,15 @@
+# v1.19.17
+
+## 🐞 Bug fixes
+- Gracefully handle conditional validation targeting conditionally rendered field
+- Prevent entry of 'e' or 'E' notation in `numeric-field`
+
 # v1.19.16
 
 ## 🎉 New features
 - Gracefully handle if uploaded file's fileUrl is not available
-- Support default value from multipart e-signature-field
-- Support custom headers and session id in e-signature-field upload
+- Support default value from multipart `e-signature-field`
+- Support custom headers and session id in `e-signature-field` upload
 
 ## 🐞 Bug fixes
 - Ensure submit button disabled state is applied on schema change

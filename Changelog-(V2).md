@@ -1,3 +1,9 @@
+# v2.0.0-alpha.17
+
+## 🐞 Bug fixes
+- Gracefully handle conditional validation targeting conditionally rendered field
+- Prevent entry of 'e' or 'E' notation in `numeric-field`
+
 # v2.0.0-alpha.16
 
 ## 🎉 New features

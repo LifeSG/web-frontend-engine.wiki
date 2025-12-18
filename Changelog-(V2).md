@@ -1,3 +1,15 @@
+# v2.0.0-alpha.18 (draft)
+
+## 🎉 New features
+- Support `<img>` html elements and schema in `popover` content
+- Add `crop` option to `image-upload`
+
+## 🐞 Bug fixes
+- Add `noWhitespaceOnly` validation rule to enforce that string inputs contain at least one character other than whitespace
+- Disable pasting of 'e' or 'E' notation in `numeric-field`
+- Update validation rules `min`, `max`, `lessThan`, and `moreThan` to support zero or negative numbers
+- Fix missing styling for certain text elements in `checkbox`, `image-upload`, `radio` and `chips`
+
 # v2.0.0-alpha.17
 
 ## 🐞 Bug fixes

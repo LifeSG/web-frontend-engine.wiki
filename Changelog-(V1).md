@@ -1,3 +1,13 @@
+# v1.19.18 (draft)
+
+## 🎉 New features
+- Add `crop` option to `image-upload`
+
+## 🐞 Bug fixes
+- Add `noWhitespaceOnly` validation rule to enforce that string inputs contain at least one character other than whitespace
+- Disable pasting of 'e' or 'E' notation in `numeric-field`
+- Update validation rules `min`, `max`, `lessThan`, and `moreThan` to support zero or negative numbers
+
 # v1.19.17
 
 ## 🐞 Bug fixes

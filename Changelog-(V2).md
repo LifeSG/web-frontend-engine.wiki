@@ -1,7 +1,6 @@
 # v2.0.0-alpha.18 (draft)
 
 ## 🎉 New features
-- Support `<img>` html elements and schema in `popover` content
 - Add `crop` option to `image-upload`
 
 ## 🐞 Bug fixes

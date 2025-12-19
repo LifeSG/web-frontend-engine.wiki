@@ -1,4 +1,4 @@
-# v2.0.0-alpha.18 (draft)
+# v2.0.0-alpha.18
 
 ## 🎉 New features
 - Add `crop` option to `image-upload`

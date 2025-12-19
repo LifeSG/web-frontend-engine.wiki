@@ -1,4 +1,4 @@
-# v1.19.18 (draft)
+# v1.19.18
 
 ## 🎉 New features
 - Add `crop` option to `image-upload`

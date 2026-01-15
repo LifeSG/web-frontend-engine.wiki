@@ -1,3 +1,11 @@
+# v1.19.19
+
+## 🎉 New features
+- Support both flat and nested upload response structures in `file-upload` for improved API flexibility when file content is not available
+
+## 🐞 Bug fixes
+- Prevent `file-upload` premature form submission while files are processing
+
 # v1.19.18
 
 ## 🎉 New features

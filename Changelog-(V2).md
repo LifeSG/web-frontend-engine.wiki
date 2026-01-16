@@ -2,6 +2,8 @@
 
 ## 🎉 New features
 - Support both flat and nested upload response structures in `file-upload` for improved API flexibility when file content is not available
+- New `whitespace` validation rule to replace `noWhitespaceOnly` rule and comes with `noLeadingOrTrailingWhitespace` option 
+- Note: `noWhitespaceOnly` rule is deprecated
 
 ## 🐞 Bug fixes
 - Prevent `file-upload` premature form submission while files are processing

@@ -1,3 +1,12 @@
+# v2.0.0-alpha.20
+
+## 🎉 New features
+- `array-field`
+  - Customisability for `add` and `remove` buttons
+  - Ability to skip remove confirmation modal
+  - Min / max validation error message for pre-filled values
+  - Basic support of custom components
+
 # v2.0.0-alpha.19
 
 ## 🎉 New features

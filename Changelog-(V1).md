@@ -1,7 +1,7 @@
 # v1.19.21
 
 ## 🐞 Bug fixes
-- `e-signature`: Update `handleChange` to handle clearing and saving of signature without drawing a new one
+- `e-signature-field`: Update `handleChange` to handle clearing and saving of signature without drawing a new one
 
 # v1.19.20
 

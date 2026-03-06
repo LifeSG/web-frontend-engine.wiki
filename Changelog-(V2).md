@@ -1,3 +1,14 @@
+# v2.0.0
+
+## 🎉 New features
+- New `bulletType` for `list`
+- New `fileExtension` validation rule for `file-upload`
+- `matches` validation validates file names in `image-upload`
+- New optional `initialEntries` property for `array-field` to control the number of pre-populated entries on initial load
+
+## 🐞 Bug fixes
+- Fix to validation of inner fields of `array-field` for newly-added entries
+
 # v2.0.0-alpha.21
 
 ## 🐞 Bug fixes

@@ -1,7 +1,6 @@
 # v1.19.22
 
 ## 🎉 New features
-- New `fileExtension` validation rule for `file-upload`
 - `matches` validation validates file names in `image-upload`
 - New optional `initialEntries` property for `array-field` to control the number of pre-populated entries on initial load
 

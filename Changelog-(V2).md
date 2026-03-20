@@ -1,4 +1,4 @@
-# v2.1.0
+<!-- # v2.1.0
 
 ## 🎉 New features
 - New Frontend Engine `recaptchaSiteKey` prop to serve reCAPTCHA in the form
@@ -7,6 +7,13 @@
   - **Breaking change** Migration of `reverseGeoCodeEndpoint` and `convertLatLngToXYEndpoint` into `mapApi` object, endpoints are using `POST` instead of `GET`
   - **Breaking change** New `mapApi.search` endpoint to make location search
   - Optional integration with reCAPTCHA to make API calls
+-->
+
+# v2.0.1
+
+## 🎉 New features
+
+- Added aria label to `location-field` location refresh to support accessibility
 
 # v2.0.0
 

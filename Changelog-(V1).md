@@ -1,3 +1,13 @@
+# v1.20.0
+
+- New Frontend Engine `recaptchaSiteKey` prop to serve reCAPTCHA in the form
+- `location-field`
+  - Added aria label to location refresh to support accessibility
+  - **Breaking change** Migration of `reverseGeoCodeEndpoint` and `convertLatLngToXYEndpoint` into `mapApi` object, endpoints are using `POST` instead of `GET`
+  - **Breaking change** New `mapApi.search` endpoint to make location search
+  - Optional integration with reCAPTCHA to make API calls
+New fileExtension validation rule for `file-upload`
+
 # v1.19.22
 
 ## 🎉 New features

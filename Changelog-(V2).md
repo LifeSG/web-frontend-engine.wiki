@@ -13,6 +13,7 @@
 ## 🎉 New features
 
 - Added aria label to `location-field` location refresh to support accessibility
+- Conditional validation support for `date-range-field`
 
 # v2.0.0
 

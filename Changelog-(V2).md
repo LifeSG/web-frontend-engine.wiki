@@ -1,3 +1,8 @@
+# v2.1.1
+
+## 🐞 Bug fixes
+- Fixed excessive memory usage in `date-range-field`
+
 # v2.1.0
 
 ## 🎉 New features

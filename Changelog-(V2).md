@@ -1,3 +1,9 @@
+# v2.1.2
+
+## 🎉 New features
+- `unique` validation to prevent duplicate values in child fields of `array-field`
+- `change` event on switching tabs in `tab` element
+
 # v2.1.1
 
 ## 🐞 Bug fixes

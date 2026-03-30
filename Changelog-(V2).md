@@ -1,3 +1,8 @@
+# v2.1.3
+
+## 🐞 Bug fixes
+- Fix to skipped validation on blur in `array-field`
+
 # v2.1.2
 
 ## 🎉 New features

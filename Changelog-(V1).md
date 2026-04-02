@@ -6,7 +6,10 @@
   - **Breaking change** Migration of `reverseGeoCodeEndpoint` and `convertLatLngToXYEndpoint` into `mapApi` object, endpoints are using `POST` instead of `GET`
   - **Breaking change** New `mapApi.search` endpoint to make location search
   - Optional integration with reCAPTCHA to make API calls
-New fileExtension validation rule for `file-upload`
+- New fileExtension validation rule for `file-upload`
+- Conditional validation support for `date-range-field`
+- `unique` validation to prevent duplicate values in child fields of `array-field`
+- `change` event on switching tabs in `tab` element
 
 # v1.19.22
 

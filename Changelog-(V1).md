@@ -1,5 +1,6 @@
 # v1.20.0
 
+## 🎉 New features
 - New Frontend Engine `recaptchaSiteKey` prop to serve reCAPTCHA in the form
 - `location-field`
   - Added aria label to location refresh to support accessibility

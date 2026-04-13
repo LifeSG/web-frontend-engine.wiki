@@ -1,3 +1,11 @@
+# v2.2.0
+
+## 🎉 New features
+-  New `otp-verification-field`
+
+## 🐞 Bug fixes
+- Move `file-upload` error message to next row on non-desktop screens
+
 # v2.1.3
 
 ## 🐞 Bug fixes

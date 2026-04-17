@@ -1,3 +1,9 @@
+# v1.20.1
+
+## 🎉 New features
+- New `show-location-modal-ready` event in `location-field`
+- New `tooltip` option in `image-upload`
+
 # v1.20.0
 
 ## 🎉 New features

@@ -1,6 +1,7 @@
 # v1.20.1
 
 ## 🎉 New features
+- New `htmlSafe` validation rule
 - New `show-location-modal-ready` event in `location-field`
 - New `tooltip` option in `image-upload`
 

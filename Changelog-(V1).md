@@ -2,7 +2,9 @@
 
 ## 🎉 New features
 - New `htmlSafe` validation rule
-- New `show-location-modal-ready` event in `location-field`
+- `location-field`
+  - New `show-location-modal-ready` event
+  - Ability to show legend in the map through `legendItems`
 - New `tooltip` option in `image-upload`
 
 # v1.20.0

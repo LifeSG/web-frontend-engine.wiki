@@ -1,3 +1,8 @@
+# v2.2.2
+
+## 🎉 New features
+- Bumped peer dependency of design system to `3.4.0-canary.1`
+
 # v2.2.1
 
 ## 🎉 New features

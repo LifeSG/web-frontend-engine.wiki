@@ -4,6 +4,7 @@
 - New `defaultAddress` property for `location-field. On refresh, the map centers on this coordinate instead of using geolocation
 - Added exclamation icon to error message of `e-signature-field`
 
+## 🐞 Bug fixes
 # v2.2.2
 
 ## 🎉 New features

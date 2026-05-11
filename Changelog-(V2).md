@@ -5,6 +5,8 @@
 - Added exclamation icon to error message of `e-signature-field`
 
 ## 🐞 Bug fixes
+- `location-field` to wait for reCAPTCHA availability before making protected API calls
+
 # v2.2.2
 
 ## 🎉 New features

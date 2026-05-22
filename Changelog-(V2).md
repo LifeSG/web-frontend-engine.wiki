@@ -1,3 +1,9 @@
+# v2.2.4
+
+## 🎉 New features
+- New `decimals` validation for `numeric-field`
+- New `rowGap` for `review` component (box variant)
+
 # v2.2.3
 
 ## 🎉 New features

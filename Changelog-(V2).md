@@ -1,3 +1,9 @@
+# v2.2.5
+
+## 🐞 Bug fixes
+- Fixed brief 0 KB flicker on `image-upload` while images are still processing
+- Fixed field remaining invalid briefly after successful upload in `file-upload`
+
 # v2.2.4
 
 ## 🎉 New features

@@ -1,3 +1,8 @@
+# v2.2.6
+
+## 🎉 New features
+- New `allowDeselection`, `layoutColumns`, `minItemWidth` and `stretch` for radio button toggle field
+
 # v2.2.5
 
 ## 🐞 Bug fixes

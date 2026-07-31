@@ -2,7 +2,7 @@
 
 The major changes in this version are the migration of `@lifesg/react-design-system` to V4 and the switch from Styled Components (CSS-in-JS) to Linaria (build-time CSS extraction).
 
-Refer to the [Design System V4 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V4) for the full installation instructions.
+Refer to the [Design System V4 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V4) for the full installation instructions and list of breaking changes.
 
 ## Specificity
 
@@ -20,11 +20,15 @@ In your CSS entrypoint, include the following cascade layer declaration at the t
 
 Styled Components has been removed as a peer dependency.
 
+## CSS
+
+The FEE bundles and imports the CSS styles automatically. 
+
 ## Columns
 
-The deprecated V1 columns have been removed.
+The deprecated V1 columns `desktop`, `tablet` and `mobile` have been removed.
 
-### V1 usage
+### V1/V2 usage
 
 ```json
 {
@@ -36,7 +40,7 @@ The deprecated V1 columns have been removed.
 }
 ```
 
-### V2 usage
+### V3 usage
 
 ```json
 {
@@ -62,7 +66,7 @@ In general, you can map the columns based on this:
 
 The grid system introduced in DS V3 is now the default. `customOptions` has been removed from `section` and `grid` elements.
 
-### V1 usage
+### V1/V2 usage
 
 ```json
 {
@@ -81,7 +85,7 @@ The grid system introduced in DS V3 is now the default. `customOptions` has been
 }
 ```
 
-### V2 usage
+### V3 usage
 
 ```json
 {
@@ -103,7 +107,7 @@ The grid system introduced in DS V3 is now the default. `customOptions` has been
 
 All deprecated `text-*` elements have been removed. Switch to the corresponding `heading-*` and `body-*` elements.
 
-> Note: All text weights are regular by default, set the weight accordingly.
+> Note: All font weights are regular by default, set the weight accordingly.
 
 | v1 text        | V2 text     | weight  |
 | -------------- | ----------- | ------- |
@@ -123,3 +127,9 @@ All deprecated `text-*` elements have been removed. Switch to the corresponding 
 | text-xsmall    | body-xs     | regular |
 
 > For more information, refer to: [Design system typography documentation](https://designsystem.life.gov.sg/react/index.html?path=/docs/core-typography--docs)
+
+`ITextSchema` has been removed, use `ITypographySchema` instead.
+
+## Divider
+
+The `desktopCols`, `tabletCols` and `mobileCols` props have been removed. Switch to the new `xxsCols` - `xlCols` grid system.

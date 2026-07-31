@@ -4,25 +4,19 @@ The major changes in this version are the migration of `@lifesg/react-design-sys
 
 Refer to the [Design System V4 migration guide](https://github.com/LifeSG/react-design-system/wiki/Migrating-to-V4) for the full installation instructions and list of breaking changes.
 
-## Specificity
-
-Depending on your project setup, you may encounter specificity issues where styles from `main.css` and DS component styles take precedence over FEE and your custom styles.
-
-In your CSS entrypoint, include the following cascade layer declaration at the top. This line must be loaded before any other CSS declarations:
-
-```css
-@layer main, fds, fee;
-```
-
 # Changes
 
 ## Peer dependencies
 
 Styled Components has been removed as a peer dependency.
 
-## CSS
+## CSS imports
 
-The FEE bundles and imports the CSS styles automatically. 
+Similar to the FDS, FEE now bundles and imports the CSS styles automatically. 
+
+## Cascade layers
+
+Component styles created by FEE are wrapped in `@layer fee`.
 
 ## Columns
 
@@ -64,7 +58,7 @@ In general, you can map the columns based on this:
 
 ## Grids
 
-The grid system introduced in DS V3 is now the default. `customOptions` has been removed from `section` and `grid` elements.
+The grid system introduced in FDS V3 is now the default. `customOptions` has been removed from `section` and `grid` elements.
 
 ### V1/V2 usage
 
@@ -133,3 +127,15 @@ All deprecated `text-*` elements have been removed. Switch to the corresponding 
 ## Divider
 
 The `desktopCols`, `tabletCols` and `mobileCols` props have been removed. Switch to the new `xxsCols` - `xlCols` grid system.
+
+# Troubleshooting
+
+## Specificity
+
+Depending on your project setup, you may encounter specificity issues where styles from `main.css` and FDS component styles take precedence over FEE and your custom styles.
+
+In your CSS entrypoint, include the following cascade layer declaration at the top. This line must be loaded before any other CSS declarations:
+
+```css
+@layer main, fds, fee;
+```

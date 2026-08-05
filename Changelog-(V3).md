@@ -9,6 +9,7 @@
 - [a11y] The confirmation prompts in `location-field` and `image-upload` have improved scroll behaviour and focus trapping
 - **[WARNING]** Apply cascade layer to component styles with `@layer fee`
 - Migrated all components to Linaria
+- **[BREAKING]** Remove Styled Components from peer dependencies
 
 ## 🐞 Bug fixes
 - Fix error when accessing `image-upload` events documentation in Storybook

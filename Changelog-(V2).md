@@ -1,3 +1,14 @@
+# v2.2.7
+
+## 🐞 Bug fixes
+- Fixed broken image upload event stories
+- Fixed error state styling for radio and checkbox of toggle variant
+- Fixed extra spacing for Form title when it is an empty string
+- Prevent scroll wheel from changing numeric field
+- Radio button (toggle) 
+  - Reverts to undefined on deselection
+  - Fill available width when in `stretch` mode
+
 # v2.2.6
 
 ## 🎉 New features

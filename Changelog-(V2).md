@@ -1,7 +1,7 @@
 # v2.2.8
 
 ## 🎉 New features
-- `restrictNonSGLocation` prop to `location-field` that prevents confirming or submitting locations outside Singapore.
+- `restrictNonSGLocation` prop to `location-field` that prevents confirming or submitting locations outside Singapore
 
 # v2.2.7
 

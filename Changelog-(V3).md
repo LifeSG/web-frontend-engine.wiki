@@ -1,4 +1,4 @@
-# v3.0.0-alpha.2
+# v3.0.0-alpha.2 (draft)
 
 ## 🎉 New features
 - **[BREAKING]** Change the `radio-button` layout column sizing from mobile, tablet, desktop to `xxs` - `xxl`

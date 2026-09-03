@@ -1,3 +1,9 @@
+# v3.0.0-alpha.2
+
+## 🎉 New features
+- **[BREAKING]** Change the `radio-button` layout column sizing from mobile, tablet, desktop to `xxs` - `xxl`
+- Support validation modes on radio deselection
+
 # v3.0.0-alpha.1
 
 ## 🎉 New features

@@ -1,3 +1,10 @@
+# v2.2.9
+
+## 🐞 Bug fixes
+- Fixed `e-signature-field` failing to load images when the request required cookies — loadImage now passes credentials with the request
+- Fixed fields with when-based validation dependencies not revalidating with yup when a dependent field's value changes
+- Fixed `radio` field not preserving blur state and not respecting validation modes on deselection
+
 # v2.2.8
 
 ## 🎉 New features

@@ -2,6 +2,16 @@
 
 ## 🐞 Bug fixes
 - Fixed fields with when-based validation dependencies to skip evaluating non-when validation rules during conditional validation
+- Fixed `image-upload`'s `matches` validation rule incorrectly blocking valid file
+submissions
+- Removed error state styling for toggle variant of `checkbox-group`
+
+## 🛡️ Security hardening
+  - `button`: restrict `href` to `http`, `https`, `mailto`, and `tel` schemes only
+  - `iframe`: validate `postMessage` origin against the iframe's `src` by default
+  - `location-field`: escape search queries before use in regular expressions to prevent excessive processing time (ReDoS)
+  - `sanitize-html`: restrict allowed attributes to safe defaults (no wildcard)
+  - Schema-authored CSS (`cssText`) now strips `@import` and `url()` to prevent loading of arbitrary external resources
 
 # v2.2.9
 

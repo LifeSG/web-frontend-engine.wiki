@@ -1,3 +1,8 @@
+# v2.2.10
+
+## 🐞 Bug fixes
+- Fixed fields with when-based validation dependencies to skip evaluating non-when validation rules during conditional validation
+
 # v2.2.9
 
 ## 🐞 Bug fixes

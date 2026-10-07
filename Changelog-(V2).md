@@ -5,7 +5,7 @@
 - Fixed `image-upload`'s `matches` validation rule incorrectly blocking valid file
 submissions
 - Removed error state styling for toggle variant of `checkbox-group`
-- Updated `location-field` `set-current-location` to track if recaptcha is ready
+- Updated `location-field` `set-current-location` when reCAPTCHA becomes ready so current-location handling initialises at the right time
 
 ## 🛡️ Security hardening
   - `button`: restrict `href` to `http`, `https`, `mailto`, and `tel` schemes only

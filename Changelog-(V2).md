@@ -1,3 +1,10 @@
+# v2.2.11
+
+## 🐞 Bug fixes
+- Fixed conditional revalidation to run only for dependent fields
+- Prevented conditional revalidation from incorrectly clearing top-level errors
+- Re-registered `location-field`'s `set-current-location` handler when `isRecaptchaReady` changes
+
 # v2.2.10
 
 ## 🐞 Bug fixes

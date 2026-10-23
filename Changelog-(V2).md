@@ -1,3 +1,14 @@
+# v2.2.12
+
+## 🐞 Bug fixes
+- Fixed `image-upload` tracking images by index instead of id, and ensured image ids are unique
+- Removed `aria-readonly` from `location-field` button
+
+## 🛡️ Security hardening
+- `file-upload`, `e-signature-field`: only fetch prefilled `fileUrl` when it is an `http(s)` URL
+- `FileHelper`: restrict `sanitizeFileName` to safe characters and strip path traversal sequences
+- Schema-authored CSS (`cssText`): allowlist layout declarations and resolve CSS escapes before filtering
+
 # v2.2.11
 
 ## 🐞 Bug fixes

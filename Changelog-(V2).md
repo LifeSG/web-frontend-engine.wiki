@@ -1,4 +1,4 @@
-# v2.2.12
+# v2.3.0
 
 ## 🐞 Bug fixes
 - Fixed `image-upload` tracking images by index instead of id, and ensured image ids are unique

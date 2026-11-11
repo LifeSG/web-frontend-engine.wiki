@@ -3,6 +3,24 @@
 ## 🎉 New features
 - **[BREAKING]** Change the `radio-button` layout column sizing from mobile, tablet, desktop to `xxs` - `xxl`
 - Support validation modes on radio deselection
+- Dependency updates, including
+- Fixed fields with when-based validation dependencies not revalidating with yup when a dependent field's value changes
+
+## 🐞 Bug fixes
+- Fixed `image-upload`'s matches validation rule incorrectly blocking valid file submissions
+- Fixed conditional revalidation to run only for dependent fields
+- Prevented conditional revalidation from incorrectly clearing top-level errors
+- Re-registered `location-field`'s `set-current-location` handler when `isRecaptchaReady` changes
+
+## 🛡️ Security hardening
+- `button`: restrict href to http, https, mailto, and tel schemes only
+- `iframe`: validate postMessage origin against the iframe's src by default
+- `location-field`: escape search queries before use in regular expressions to prevent excessive processing time (ReDoS)
+- `sanitize-html`: restrict allowed attributes to safe defaults (no wildcard)
+- Schema-authored CSS (`cssText`) now strips `@import` and `url()` to prevent loading of arbitrary external resources; allowlist layout declarations and resolve CSS escapes before filtering
+- Schema regex inputs now capped at 1000 characters by default
+- `file-upload`, `e-signature-field`: only fetch prefilled `fileUrl` when it is an `http(s)` URL
+- `FileHelper`: restrict file names to safe characters and strip path traversal sequences
 
 # v3.0.0-alpha.1
 

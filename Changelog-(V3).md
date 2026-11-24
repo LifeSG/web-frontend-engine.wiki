@@ -1,16 +1,20 @@
-# v3.0.0-alpha.2 (draft)
+# v3.0.0-alpha.2
 
 ## 🎉 New features
 - **[BREAKING]** Change the `radio-button` layout column sizing from mobile, tablet, desktop to `xxs` - `xxl`
 - Support validation modes on radio deselection
 - Dependency updates, including
-- Fixed fields with when-based validation dependencies not revalidating with yup when a dependent field's value changes
+  - Fixed fields with when-based validation dependencies not revalidating with yup when a dependent field's value changes
 
 ## 🐞 Bug fixes
 - Fixed `image-upload`'s matches validation rule incorrectly blocking valid file submissions
 - Fixed conditional revalidation to run only for dependent fields
 - Prevented conditional revalidation from incorrectly clearing top-level errors
 - Re-registered `location-field`'s `set-current-location` handler when `isRecaptchaReady` changes
+- Prevent scroll wheel from changing numeric field value
+- Radio button (toggle)
+  - Reverts to undefined on deselection
+  - Fill available width when in stretch mode
 
 ## 🛡️ Security hardening
 - `button`: restrict href to http, https, mailto, and tel schemes only

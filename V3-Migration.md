@@ -128,6 +128,46 @@ All deprecated `text-*` elements have been removed. Switch to the corresponding 
 
 The `desktopCols`, `tabletCols` and `mobileCols` props have been removed. Switch to the new `xxsCols` - `xlCols` grid system.
 
+## Radio button
+
+The `customOptions.layoutType` prop for the toggle variant is now aligned to the FDS breakpoints.
+
+### V2 usage
+
+```
+{
+  uiType: 'radio',
+  customOptions: {
+    layoutColumns: {
+      mobile: 8,
+      tablet: 4,
+      desktop: 3,
+    },
+    styleType: 'toggle'
+  }
+}
+```
+
+### V3 usage
+
+```
+{
+  uiType: 'radio',
+  customOptions: {
+    layoutColumns: {
+      xxs: 8,
+      xs: 8,
+      sm: 8,
+      md: 4,
+      lg: 3,
+      xl: 3,
+      xxl: 3
+    },
+    styleType: 'toggle'
+  }
+}
+```
+
 # Troubleshooting
 
 ## Specificity
